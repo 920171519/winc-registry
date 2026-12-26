@@ -2,6 +2,45 @@
   "plugins": [
     {
       "descriptions": {
+        "en-US": "Angular language server for Angular templates (*.component.html), using @angular/language-server installed in the project.",
+        "zh-CN": "通过项目中的 @angular/language-server 为 Angular 模板（*.component.html）提供语言服务器支持。"
+      },
+      "detailSha256": "8d1cefe3817f47ad2ffb9f5624efb8eac9d118132e4cfc08fa5b837ee55959d3",
+      "download": {
+        "filesSha256": "91ea1abfbfb0d252549fb33145a7fb1e6709ec7b84ef6f32ae46428b35d25aaa",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/2286721642/winc-angular-lsp/zip/daf4fa4bd616b73a9f3563f3301e35153dee3e6b"
+      },
+      "id": "2286721642.winc-angular-lsp",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Angular Language Service",
+        "zh-CN": "Angular 语言服务"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "f18d06b4d9a07ceb9d8ce473e5fee9030bd3a3d7c2b497753299505cdbcec3fe",
+      "source": {
+        "commit": "daf4fa4bd616b73a9f3563f3301e35153dee3e6b",
+        "committedAt": "2026-12-26T23:45:39+08:00",
+        "official": false,
+        "ownerId": "43333114",
+        "path": "plugins/angular",
+        "repositoryId": "1512506542",
+        "url": "https://github.com/2286721642/winc-angular-lsp"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
         "en-US": "Slint syntax highlighting, snippets, language server integration and live preview.",
         "zh-CN": "为 Slint 提供语法高亮、代码片段、语言服务器支持和实时预览。"
       },
@@ -2321,8 +2360,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-26T23:20:10+00:00",
-  "registryCommit": "01f811e17d2f08c514cbfedef77c9e49f300a075",
+  "publishedAt": "2026-12-26T23:21:11+00:00",
+  "registryCommit": "ea215ebb694bad1c1fa2af5c7769dbaa2e55104b",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
