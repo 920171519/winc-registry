@@ -1,4 +1,4 @@
 repository = "DEEIX-AI/winc-plugins"
 path = "plugins/python"
-version = "1.4.0"
-commit = "e791885ce444e6ea05783ce8556cc3d7008e9e1e"
+version = "1.5.0"
+commit = "b9541fe1cd5e187799edf7d77dedb78ad0a8db04"
