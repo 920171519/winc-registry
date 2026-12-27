@@ -453,11 +453,11 @@
         "en-US": "Format 62 file types including web, Java, SQL and Python. Optional fixes. Requires Node.js 24.15+.",
         "zh-CN": "格式化前端、Java、SQL、Python 等 62 种文件，支持保存时格式化与可选修复。需要 Node.js 24.15+。"
       },
-      "detailSha256": "d70fe97df6484a839c4bf3bfa25120598f96a9891fa1b1df34d4475a5625d2d5",
+      "detailSha256": "1b794c636cc5e88813b5041ce6f1c4df999ce76c439440a6b32117696f7cedd0",
       "download": {
-        "filesSha256": "e2a1e5f8d1503b4ace815078bf4e74d5089cac220f34c427aa5dce5e905babe5",
+        "filesSha256": "2d467417492222e6b2b2c7e332139f4f8676bd03a62ea599b254cc86ab727e70",
         "type": "github-archive",
-        "url": "https://codeload.github.com/szymczykx/winc-formatter/zip/f0fcf3e8ad9165cdc45e31bd862adf0e1f2d4024"
+        "url": "https://codeload.github.com/szymczykx/winc-formatter/zip/df5792425ddeef1a9b4a6c0e124c589619373ecb"
       },
       "id": "iks.formatter",
       "kind": "declarative",
@@ -470,10 +470,10 @@
       "platforms": [
         "macos"
       ],
-      "registrationSha256": "d0d21103db63be9568a720fd0b0fc5e985c5ea35d71f5121a50c7723e0e6198c",
+      "registrationSha256": "1f633c6127fd7150278a1848b6dc2a0c1c474062c4d6daa5c231bfd6d2ee2adb",
       "source": {
-        "commit": "f0fcf3e8ad9165cdc45e31bd862adf0e1f2d4024",
-        "committedAt": "2026-12-27T05:44:45+08:00",
+        "commit": "df5792425ddeef1a9b4a6c0e124c589619373ecb",
+        "committedAt": "2026-12-27T08:17:32+08:00",
         "official": false,
         "ownerId": "63205283",
         "path": "plugins/formatter",
@@ -481,7 +481,7 @@
         "url": "https://github.com/szymczykx/winc-formatter"
       },
       "status": "active",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "winc": ">=0.3.1030"
     },
     {
@@ -2396,8 +2396,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-26T23:25:25+00:00",
-  "registryCommit": "fa5eeb7b7d15bcf7ecd690a64187b7fa1872ecb3",
+  "publishedAt": "2026-12-27T00:30:32+00:00",
+  "registryCommit": "63f1f2b65ca672e6811d9763840d811cdd4e4e36",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
