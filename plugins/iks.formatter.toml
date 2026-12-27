@@ -2,5 +2,5 @@ repository = "szymczykx/winc-formatter"
 owner_id = 63205283
 repository_id = 1510372206
 path = "plugins/formatter"
-version = "0.2.3"
-commit = "f0fcf3e8ad9165cdc45e31bd862adf0e1f2d4024"
+version = "0.2.4"
+commit = "df5792425ddeef1a9b4a6c0e124c589619373ecb"
