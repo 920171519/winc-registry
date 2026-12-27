@@ -995,6 +995,44 @@
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "Syntax highlighting and the language server for Blood, and commands to run, build, check, test and lint Blood code.",
+        "zh-CN": "提供 Blood 的语法高亮与语言服务器，以及运行、构建、检查、测试和 lint 命令。"
+      },
+      "detailSha256": "ab5d6005d5026ea87a3a49d8aa01523352fe589541eacaca15b9a5112eb10fde",
+      "download": {
+        "filesSha256": "abb8a3f6775bee8597e9a5dc128bfad04d59ce74b8a226594d1791535bd54812",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/9b8d74584afa467d0b5df3cc24f050845ed7d4ee"
+      },
+      "id": "winc.blood",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Blood",
+        "zh-CN": "Blood"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "32f5bf33fea681f31c62d3da2a05ae3385f2bc804e63d26bbc986b78b85d5559",
+      "source": {
+        "commit": "9b8d74584afa467d0b5df3cc24f050845ed7d4ee",
+        "committedAt": "2026-12-27T20:39:48Z",
+        "official": true,
+        "ownerId": "282221413",
+        "path": "plugins/blood",
+        "repositoryId": "1486748215",
+        "url": "https://github.com/DEEIX-AI/winc-plugins"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.4.0"
+    },
+    {
       "descriptions": {
         "en-US": "Run JavaScript and TypeScript files with Bun, and run bun test, bun install and package scripts in Bun projects.",
         "zh-CN": "以 Bun 运行 JavaScript 与 TypeScript 文件，并在 Bun 项目中执行 bun test、bun install 与项目脚本。"
@@ -2927,8 +2965,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-27T19:15:45+00:00",
-  "registryCommit": "7596dd8ec1338794d62dd8afec077a07ba08e370",
+  "publishedAt": "2026-12-27T20:42:03+00:00",
+  "registryCommit": "0518cd3a0edde013bf45f23b3f653aa092d77609",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
