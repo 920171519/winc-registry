@@ -2,6 +2,45 @@
   "plugins": [
     {
       "descriptions": {
+        "en-US": "Angular language server for Angular templates (*.component.html), using @angular/language-server installed in the project.",
+        "zh-CN": "通过项目中的 @angular/language-server 为 Angular 模板（*.component.html）提供语言服务器支持。"
+      },
+      "detailSha256": "8d1cefe3817f47ad2ffb9f5624efb8eac9d118132e4cfc08fa5b837ee55959d3",
+      "download": {
+        "filesSha256": "91ea1abfbfb0d252549fb33145a7fb1e6709ec7b84ef6f32ae46428b35d25aaa",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/2286721642/winc-angular-lsp/zip/daf4fa4bd616b73a9f3563f3301e35153dee3e6b"
+      },
+      "id": "2286721642.winc-angular-lsp",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Angular Language Service",
+        "zh-CN": "Angular 语言服务"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "f18d06b4d9a07ceb9d8ce473e5fee9030bd3a3d7c2b497753299505cdbcec3fe",
+      "source": {
+        "commit": "daf4fa4bd616b73a9f3563f3301e35153dee3e6b",
+        "committedAt": "2026-12-26T23:45:39+08:00",
+        "official": false,
+        "ownerId": "43333114",
+        "path": "plugins/angular",
+        "repositoryId": "1512506542",
+        "url": "https://github.com/2286721642/winc-angular-lsp"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
         "en-US": "Slint syntax highlighting, snippets, language server integration and live preview.",
         "zh-CN": "为 Slint 提供语法高亮、代码片段、语言服务器支持和实时预览。"
       },
@@ -73,13 +112,13 @@
     },
     {
       "descriptions": {
-        "en-US": "Language support for Araba — .ara/.aon highlighting, file icons and snippets; araba-lsp, commands and debugger activate when the araba tools are installed"
+        "en-US": "Language support for Araba — highlighting, file icons and snippets work out of the box; araba-lsp, commands and debugger need the araba binaries, which are not publicly available yet"
       },
-      "detailSha256": "70143971c63a048f1d7032d935a735021e3b1abb73924ca0291d17de12504b4c",
+      "detailSha256": "83610ea9a94dc24aebb9e29adc3547c6fa4ea880d332853402bbab0fc5018d62",
       "download": {
-        "filesSha256": "0e0d039826fc762ae41d3fdadceece4fdeb03249b290013855691491c5beb2a9",
+        "filesSha256": "908805fab924a9f14f5a0c60144450c7b6ebd10e9c0a3ff6b5b025230bbb54c6",
         "type": "github-archive",
-        "url": "https://codeload.github.com/SOG-web/araba-winc-plugin/zip/90871ac816f6cb9d7fd21422873c18880169f608"
+        "url": "https://codeload.github.com/SOG-web/araba-winc-plugin/zip/bf4a0d5bf833846f91c9a2b512a8acbd95efbfdc"
       },
       "id": "araba.lang",
       "kind": "declarative",
@@ -90,10 +129,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "ce2ab278f56325c8a6085610b9ce4e27eafd0247026089ebe5ff1d71f07afd55",
+      "registrationSha256": "9826fbce163f0fa0a97b188b8060dd47166722690608ab98e8f7634759bef386",
       "source": {
-        "commit": "90871ac816f6cb9d7fd21422873c18880169f608",
-        "committedAt": "2026-12-24T08:45:06+01:00",
+        "commit": "bf4a0d5bf833846f91c9a2b512a8acbd95efbfdc",
+        "committedAt": "2026-12-26T17:59:21+01:00",
         "official": false,
         "ownerId": "61606062",
         "path": "plugins/araba-lang",
@@ -101,7 +140,7 @@
         "url": "https://github.com/SOG-web/araba-winc-plugin"
       },
       "status": "active",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "winc": ">=0.3.978"
     },
     {
@@ -411,6 +450,42 @@
     },
     {
       "descriptions": {
+        "en-US": "Format 62 file types including web, Java, SQL and Python. Optional fixes. Requires Node.js 24.15+.",
+        "zh-CN": "格式化前端、Java、SQL、Python 等 62 种文件，支持保存时格式化与可选修复。需要 Node.js 24.15+。"
+      },
+      "detailSha256": "1b794c636cc5e88813b5041ce6f1c4df999ce76c439440a6b32117696f7cedd0",
+      "download": {
+        "filesSha256": "2d467417492222e6b2b2c7e332139f4f8676bd03a62ea599b254cc86ab727e70",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/szymczykx/winc-formatter/zip/df5792425ddeef1a9b4a6c0e124c589619373ecb"
+      },
+      "id": "iks.formatter",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Winc Formatter"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "registrationSha256": "1f633c6127fd7150278a1848b6dc2a0c1c474062c4d6daa5c231bfd6d2ee2adb",
+      "source": {
+        "commit": "df5792425ddeef1a9b4a6c0e124c589619373ecb",
+        "committedAt": "2026-12-27T08:17:32+08:00",
+        "official": false,
+        "ownerId": "63205283",
+        "path": "plugins/formatter",
+        "repositoryId": "1510372206",
+        "url": "https://github.com/szymczykx/winc-formatter"
+      },
+      "status": "active",
+      "version": "0.2.4",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
         "en-US": "Completion, diagnostics, navigation, rename, hover, inlay hints and semantic highlighting for Zig with the zig-analyzer language server.",
         "zh-CN": "使用 zig-analyzer 语言服务器，为 Zig 提供补全、诊断、跳转、重命名、悬停提示、内联提示和语义高亮。"
       },
@@ -650,6 +725,37 @@
       "status": "active",
       "version": "0.3.0",
       "winc": ">=0.3.601"
+    },
+    {
+      "descriptions": {
+        "en-US": "為 Winc 添加繁體中文介面支援。"
+      },
+      "detailSha256": "b3306adf417612533582d8168719ee68112a5d583b0965f6f668dabb7313045d",
+      "download": {
+        "filesSha256": "942a30a3489269d2b21245746ffb40cee7962acc0f5755222ef5aecfac637920",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/rskdenkai/winc-trad-chinese/zip/a41fe44aac03b131d0b3ce3a38dc4808064f6e7c"
+      },
+      "id": "rskdenkai.trad-chinese",
+      "kind": "declarative",
+      "names": {
+        "en-US": "繁體中文語言包"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "7d63fe2564de92a772684c30e04e28bf201f690d564dcb737472a93ba87cf675",
+      "source": {
+        "commit": "a41fe44aac03b131d0b3ce3a38dc4808064f6e7c",
+        "committedAt": "2026-12-26T23:55:56+08:00",
+        "official": false,
+        "ownerId": "317327477",
+        "path": "plugins/trad-chinese",
+        "repositoryId": "1512400130",
+        "url": "https://github.com/rskdenkai/winc-trad-chinese"
+      },
+      "status": "active",
+      "version": "1.0.1",
+      "winc": ">=0.3.978"
     },
     {
       "descriptions": {
@@ -2290,8 +2396,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-25T18:22:42+00:00",
-  "registryCommit": "930cf292ebec5db541f6975b52ee04f09171921b",
+  "publishedAt": "2026-12-27T00:30:32+00:00",
+  "registryCommit": "63f1f2b65ca672e6811d9763840d811cdd4e4e36",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
