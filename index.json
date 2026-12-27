@@ -114,11 +114,11 @@
       "descriptions": {
         "en-US": "Language support for Araba — highlighting, file icons and snippets work out of the box; araba-lsp, commands and debugger need the araba binaries, which are not publicly available yet"
       },
-      "detailSha256": "83610ea9a94dc24aebb9e29adc3547c6fa4ea880d332853402bbab0fc5018d62",
+      "detailSha256": "acd7fb401932e9edb8abe6045584cf82a70d23d920a30e5b8e16ff2776738cd2",
       "download": {
-        "filesSha256": "908805fab924a9f14f5a0c60144450c7b6ebd10e9c0a3ff6b5b025230bbb54c6",
+        "filesSha256": "e4186c2c2eb447ff475d1fef5f49f32fa98de57516af1226116343cf2d2cf4ec",
         "type": "github-archive",
-        "url": "https://codeload.github.com/SOG-web/araba-winc-plugin/zip/bf4a0d5bf833846f91c9a2b512a8acbd95efbfdc"
+        "url": "https://codeload.github.com/SOG-web/araba-winc-plugin/zip/3b12ca976d7d3c0dfa598abb3f37871452a2d4d5"
       },
       "id": "araba.lang",
       "kind": "declarative",
@@ -129,10 +129,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "9826fbce163f0fa0a97b188b8060dd47166722690608ab98e8f7634759bef386",
+      "registrationSha256": "26edb5ec648ff66ed338475d70620104de99437992a836ccde257509ad0cecf7",
       "source": {
-        "commit": "bf4a0d5bf833846f91c9a2b512a8acbd95efbfdc",
-        "committedAt": "2026-12-26T17:59:21+01:00",
+        "commit": "3b12ca976d7d3c0dfa598abb3f37871452a2d4d5",
+        "committedAt": "2026-12-27T18:15:12+01:00",
         "official": false,
         "ownerId": "61606062",
         "path": "plugins/araba-lang",
@@ -140,7 +140,7 @@
         "url": "https://github.com/SOG-web/araba-winc-plugin"
       },
       "status": "active",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "winc": ">=0.3.978"
     },
     {
@@ -560,6 +560,37 @@
     },
     {
       "descriptions": {
+        "en-US": "Colourful file-type icons for the file tree, Git views, editor tabs, quick open and search results. A declarative port of the Atom file-icons package."
+      },
+      "detailSha256": "2630831bc1828ea587222f81a8a068633043e5293c1d32704097555d6a2273dc",
+      "download": {
+        "filesSha256": "00f131262774b24a6f86a3ef0b3bdebd2571e7b20d0a809bf5a85605a570a67d",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/lazhenyi/winc-file-icons/zip/464d7f9f7d30ae72eb43a9df95e4581bcaf6e8ab"
+      },
+      "id": "lazhenyi.file-icons",
+      "kind": "declarative",
+      "names": {
+        "en-US": "File Icons"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "6686bd83b32b84efe9ee8c9a2454f0c465175f1003f6d74b04f6339183ef6a34",
+      "source": {
+        "commit": "464d7f9f7d30ae72eb43a9df95e4581bcaf6e8ab",
+        "committedAt": "2026-12-25T01:06:58+08:00",
+        "official": false,
+        "ownerId": "150743559",
+        "path": "plugins/file-icons",
+        "repositoryId": "1510387202",
+        "url": "https://github.com/lazhenyi/winc-file-icons"
+      },
+      "status": "active",
+      "version": "1.1.0",
+      "winc": ">=0.3.1031"
+    },
+    {
+      "descriptions": {
         "en-US": "在 go.mod 中查看依赖更新。首次打开时可按提示安装语言服务器。"
       },
       "detailSha256": "48acb1d2bf99a130c14a39f5d1aac3b5ef32ec2367b1cb6651720ffad9f98d83",
@@ -728,13 +759,13 @@
     },
     {
       "descriptions": {
-        "en-US": "為 Winc 添加繁體中文介面支援。"
+        "en-US": "為 Winc 添加繁體中文 (zh-TW) 介面支援。"
       },
-      "detailSha256": "b3306adf417612533582d8168719ee68112a5d583b0965f6f668dabb7313045d",
+      "detailSha256": "1e0a39c21cc5018256cd043d3e92f527fc6d70223685d8ca60aec12628d28a74",
       "download": {
-        "filesSha256": "942a30a3489269d2b21245746ffb40cee7962acc0f5755222ef5aecfac637920",
+        "filesSha256": "b22912dfc5a50fa51e5d42214fb1d5b5514a849a48ce5582d6b37a58aaeba494",
         "type": "github-archive",
-        "url": "https://codeload.github.com/rskdenkai/winc-trad-chinese/zip/a41fe44aac03b131d0b3ce3a38dc4808064f6e7c"
+        "url": "https://codeload.github.com/rskdenkai/winc-trad-chinese/zip/da7b22e3348f7f97b207a6b379a678194a05801c"
       },
       "id": "rskdenkai.trad-chinese",
       "kind": "declarative",
@@ -743,10 +774,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "7d63fe2564de92a772684c30e04e28bf201f690d564dcb737472a93ba87cf675",
+      "registrationSha256": "f93dcd5d749b3e51f6bac17169bd9e7a2b4bc1dfd4ee696e61a947c297f44637",
       "source": {
-        "commit": "a41fe44aac03b131d0b3ce3a38dc4808064f6e7c",
-        "committedAt": "2026-12-26T23:55:56+08:00",
+        "commit": "da7b22e3348f7f97b207a6b379a678194a05801c",
+        "committedAt": "2026-12-27T17:43:25+08:00",
         "official": false,
         "ownerId": "317327477",
         "path": "plugins/trad-chinese",
@@ -754,7 +785,7 @@
         "url": "https://github.com/rskdenkai/winc-trad-chinese"
       },
       "status": "active",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "winc": ">=0.3.978"
     },
     {
@@ -1038,11 +1069,11 @@
         "en-US": "Configure, build, test, install and run CMake projects, with compiler errors in the editor.",
         "zh-CN": "配置、构建、测试、安装并运行 CMake 项目，并在编辑器中显示编译错误。"
       },
-      "detailSha256": "bdd422d8959f0202213db8dc050c6bb9c69667e979a6a8b13471982d780ad60a",
+      "detailSha256": "96be0ef5f94b477162e1d304cfa3eacfedb8f891f7f81e3c14991f44130a1923",
       "download": {
-        "filesSha256": "20102b5b46c5046839ee57c5a03453e2b741bc20ecc8a8f2429660d673c0895b",
+        "filesSha256": "12e0c7b0deb290627fa59a8c36d32b5d98a728386ba4daf3de05a1fc4895edda",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/59de07c8a1acb460e0d60472d6fc0c2f51077522"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/36f1775bc069a4c832bc5df2f4ec3abd98965ae6"
       },
       "id": "winc.cmake",
       "kind": "declarative",
@@ -1054,10 +1085,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "f86fca7515ef193bc3b0d174ddf3f643d4c1d2f7f5adeec1f5d3223ff8583ce7",
+      "registrationSha256": "f7ce951103ab80db4b082c9f74ce6f5b7b0e1573502bf7722dcfd4349874d9ff",
       "source": {
-        "commit": "59de07c8a1acb460e0d60472d6fc0c2f51077522",
-        "committedAt": "2026-12-17T23:01:42+08:00",
+        "commit": "36f1775bc069a4c832bc5df2f4ec3abd98965ae6",
+        "committedAt": "2026-12-27T22:13:39+08:00",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/cmake",
@@ -1065,8 +1096,8 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.1.2",
-      "winc": ">=0.2.713"
+      "version": "1.2.0",
+      "winc": ">=0.3.539"
     },
     {
       "descriptions": {
@@ -2467,11 +2498,11 @@
         "en-US": "Run Scala files with Scala CLI, format them with Scalafmt, and compile, run and test sbt projects.",
         "zh-CN": "使用 Scala CLI 运行 Scala 文件，使用 Scalafmt 格式化，以及编译、运行和测试 sbt 项目。"
       },
-      "detailSha256": "02c601833c5daac9264cd2b9ea07f2029b68501ececb14a53657b207f030e14e",
+      "detailSha256": "c4b54b349bf6b75c04540a9c6c750291363f8a13993dbdce61481e5256252de2",
       "download": {
-        "filesSha256": "94e655eaa4b14b63ba2cf397b4b7ff71af3b36282d57d170dc2f41e2ab6843f0",
+        "filesSha256": "2a1f720d3bb810a7a4bde165f9195b498c442f6af2723fac154ce501748cb102",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/bd4425692089cc7782025b64fee22be50e4ecf4e"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/36f1775bc069a4c832bc5df2f4ec3abd98965ae6"
       },
       "id": "winc.scala",
       "kind": "declarative",
@@ -2483,10 +2514,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "517b605ef23072f1f3c086887a99dc14f61104f6bfee6f0e83577dcdd0428346",
+      "registrationSha256": "59d59f47e0f18c16b0eb41865cab02f79628d8527f846d3312a8ab908992dd6d",
       "source": {
-        "commit": "bd4425692089cc7782025b64fee22be50e4ecf4e",
-        "committedAt": "2026-12-21T16:41:20Z",
+        "commit": "36f1775bc069a4c832bc5df2f4ec3abd98965ae6",
+        "committedAt": "2026-12-27T22:13:39+08:00",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/scala",
@@ -2494,7 +2525,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "winc": ">=0.3.539"
     },
     {
@@ -2679,6 +2710,118 @@
     },
     {
       "descriptions": {
+        "en-US": "Choose an environment, send the request at the caret in a .http file and inspect the formatted response in Winc.",
+        "zh-CN": "在 .http 文件中选择环境，发送光标所在的请求，在 Winc 内查看格式化响应。"
+      },
+      "detailSha256": "d60a5b4a16894acd9c576ebb1c4ee7447ff0c127ced150bea833e32b90dc13dd",
+      "download": {
+        "filesSha256": "e5555a4657fadcbaaaaa7c36f7620cfcad4372b844142a92adeb2de03e02c392",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/a142857/winc-plugins/zip/93271d550e1edf5df5b17e7575b9faa1e4131f38"
+      },
+      "id": "wuyihao.http-client-plus",
+      "kind": "declarative",
+      "names": {
+        "en-US": "HTTP Client Plus",
+        "zh-CN": "HTTP Client Plus"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "registrationSha256": "a06b4c2f307fb4a5cd0e67477aee62c1dc823272b9138ac597f836be17b77ba1",
+      "source": {
+        "commit": "93271d550e1edf5df5b17e7575b9faa1e4131f38",
+        "committedAt": "2026-12-27T16:57:01+08:00",
+        "official": false,
+        "ownerId": "12496277",
+        "path": "plugins/http-client-plus",
+        "repositoryId": "1513531600",
+        "url": "https://github.com/a142857/winc-plugins"
+      },
+      "status": "active",
+      "version": "1.4.1",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
+        "en-US": "Search a Makefile by target name or comment, then run the selected target in the Winc terminal.",
+        "zh-CN": "按名称或注释搜索 Make 目标，在 Winc 终端中运行选中的目标。"
+      },
+      "detailSha256": "3a84375e57279ee7363fea7f7944e200d04d94f07a92a49dbbc862ba3dca335c",
+      "download": {
+        "filesSha256": "b6d901744baf08bd800c12406e7f33c763695d0815ef24aaa3ec66be3748f258",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/a142857/winc-plugins/zip/93271d550e1edf5df5b17e7575b9faa1e4131f38"
+      },
+      "id": "wuyihao.make-target-picker",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Make Target Picker",
+        "zh-CN": "Make 目标选择器"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "a58713c4cbfaa7317de154ec329dd010bbfd6c3ac9024f0e664d29e714b7bef8",
+      "source": {
+        "commit": "93271d550e1edf5df5b17e7575b9faa1e4131f38",
+        "committedAt": "2026-12-27T16:57:01+08:00",
+        "official": false,
+        "ownerId": "12496277",
+        "path": "plugins/make-target-picker",
+        "repositoryId": "1513531600",
+        "url": "https://github.com/a142857/winc-plugins"
+      },
+      "status": "active",
+      "version": "1.2.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
+        "en-US": "Preview a saved Markdown file in the Winc terminal. Switch between Glow and mdcat and see edits on save.",
+        "zh-CN": "在 Winc 终端预览已保存的 Markdown 文件，随时切换 Glow 与 mdcat，保存后自动刷新。"
+      },
+      "detailSha256": "86b0a0f0fece4efd328a32576c2be5a949e17d9a6c891780a8cf01ce560db1a0",
+      "download": {
+        "filesSha256": "bdf1c329df30138978d946771c141743dfaef8cc63493e615754e26ffc1c103b",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/a142857/winc-plugins/zip/93271d550e1edf5df5b17e7575b9faa1e4131f38"
+      },
+      "id": "wuyihao.markdown-terminal-preview",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Markdown Terminal Preview",
+        "zh-CN": "Markdown 终端预览"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "registrationSha256": "157c7582a96cde1b956b14b21804849f7d174a008dd2ffb4ac8f7d9abf39f91d",
+      "source": {
+        "commit": "93271d550e1edf5df5b17e7575b9faa1e4131f38",
+        "committedAt": "2026-12-27T16:57:01+08:00",
+        "official": false,
+        "ownerId": "12496277",
+        "path": "plugins/markdown-terminal-preview",
+        "repositoryId": "1513531600",
+        "url": "https://github.com/a142857/winc-plugins"
+      },
+      "status": "active",
+      "version": "1.4.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
         "en-US": "Start a local static HTTP server with live reload for HTML files and folders.",
         "zh-CN": "一键启动本地静态 HTTP 服务器并支持文件保存自动刷新（Live Reload）。"
       },
@@ -2710,6 +2853,39 @@
       "status": "active",
       "version": "0.1.1",
       "winc": ">=0.3.601"
+    },
+    {
+      "descriptions": {
+        "en-US": "Protocol Buffers navigation through a pinned Buf language server."
+      },
+      "detailSha256": "e64706559bcbfedcff9d12016f9635a3ed06264721f2e39e9080ffe16e08c297",
+      "download": {
+        "filesSha256": "62cd82182403bd466885cff37b5f2ee6eaa2a0b39703d914486cde4b57f1a71e",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/YIYMOU/winc-proto-lsp/zip/e90cd0d0cdeebb7473e69da6b4f095fd8d52533b"
+      },
+      "id": "yiymou.proto-lsp",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Proto LSP"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "997083fe3f3bcc1b94c07dc95ae5168bf8b9393fefbb3d926427bc564777c544",
+      "source": {
+        "commit": "e90cd0d0cdeebb7473e69da6b4f095fd8d52533b",
+        "committedAt": "2026-12-27T20:49:33+08:00",
+        "official": false,
+        "ownerId": "76717106",
+        "path": "plugins/winc-proto-lsp",
+        "repositoryId": "1513557556",
+        "url": "https://github.com/YIYMOU/winc-proto-lsp"
+      },
+      "status": "active",
+      "version": "0.2.0",
+      "winc": ">=0.3.1031-nightly.6"
     },
     {
       "descriptions": {
@@ -2751,8 +2927,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-27T17:19:54+00:00",
-  "registryCommit": "ec45ebc4be005215e0f314580d711263341e917d",
+  "publishedAt": "2026-12-27T17:37:50+00:00",
+  "registryCommit": "4c720f1c1d6d2b0b60a545a9ea80411f2a51f492",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
