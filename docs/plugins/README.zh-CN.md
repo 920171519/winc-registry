@@ -40,7 +40,7 @@ plugins/
 | 字段 | 规则 |
 | --- | --- |
 | `manifestVersion` | 整数 `1`。缺失或未知版本会被拒绝。 |
-| `type` | 填写 `declarative`，通过 `contributes` 声明功能，禁止顶层 `main`。保留类型 `code` 不在 v1 收录范围内。 |
+| `type` | 填写 `declarative`，通过 `contributes` 声明功能，禁止顶层 `main`。`code` 类型仅限官方插件使用，须填写 `main`，并在 `main.binaries` 中为每个支持的系统提供 `arm64` 和 `x64` 两种架构的压缩包，来自 `winc-plugins` 的 Release。 |
 | `id` | 全局唯一。至少两段，用英文句点分隔。每段由小写字母、数字、`_` 或 `-` 组成。`winc.*` 仅供官方插件使用。 |
 | `name` | 非空的显示名称。 |
 | `version` | SemVer 版本，必须与注册文件完全一致。 |

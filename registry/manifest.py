@@ -26,7 +26,7 @@ def parse_manifest(data):
     return json.loads(data, object_pairs_hook=unique_keys, parse_constant=invalid_constant)
 
 
-def ensure_supported(manifest):
+def ensure_supported(manifest, official):
     if not isinstance(manifest, dict):
         raise TypeError("Invalid plugin manifest")
     if type(manifest.get("manifestVersion")) is not int or manifest["manifestVersion"] != 1:
@@ -35,15 +35,26 @@ def ensure_supported(manifest):
     if kind not in ("declarative", "code"):
         raise ValueError("Invalid plugin type")
     if kind == "code":
-        if not isinstance(manifest.get("main"), dict):
+        if not official:
+            raise ValueError("Community plugins must be declarative")
+        if "main" not in manifest:
             raise ValueError("Code plugin requires main")
-        raise ValueError("Registry v1 accepts declarative plugins only")
-    if "main" in manifest:
+    elif "main" in manifest:
         raise ValueError("Declarative plugin cannot declare main")
 
 
-def validate_manifest(manifest):
-    ensure_supported(manifest)
+def validate_programs(manifest):
+    main = manifest["main"]
+    platforms = main.get("platforms") or manifest.get("platforms") or ("macos", "linux", "windows")
+    expected = {f"{platform}-{arch}" for platform in platforms for arch in ("arm64", "x64")}
+    if missing := sorted(expected - main["binaries"].keys()):
+        raise ValueError("Missing prebuilt programs — " + ", ".join(missing))
+
+
+def validate_manifest(manifest, *, official=False):
+    ensure_supported(manifest, official)
     error = next(VALIDATOR.iter_errors(manifest), None)
     if error:
         raise ValueError(f"Invalid plugin manifest — {error.json_path}: {error.message}")
+    if manifest["type"] == "code":
+        validate_programs(manifest)

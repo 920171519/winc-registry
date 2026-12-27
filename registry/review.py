@@ -56,9 +56,8 @@ def manifest(reg):
 
 def review_flags(old, new):
     flags = []
-    if "main" in old or "main" in new:
-        flags.append("Unsupported main entry")
     for key, label in (
+        ("main", "Main program"),
         ("permissions", "Permissions"),
         ("requires", "Dependencies"),
         ("platforms", "Platforms"),
@@ -76,6 +75,19 @@ def review_flags(old, new):
     ):
         flags.append("Commands or tools")
     return flags
+
+
+def program_rows(plugin, old, new):
+    before, after = (item.get("main", {}).get("binaries", {}) for item in (old, new))
+    rows = []
+    for target in sorted(before.keys() | after.keys()):
+        if before.get(target) != after.get(target):
+            cells = [
+                f"{item['url']}<br>`{item['sha256']}`" if item else "—"
+                for item in (before.get(target), after.get(target))
+            ]
+            rows.append(f"| `{plugin}` | {target} | {' | '.join(cells)} |")
+    return rows
 
 
 def source_changed(old, new):
@@ -119,7 +131,7 @@ def update_flags(old, new):
 
 
 def compare(before, after, *, manual=None):
-    rows, errors = [], []
+    rows, programs, errors = [], [], []
     for plugin in sorted(before.keys() | after.keys()):
         old, new = before.get(plugin), after.get(plugin)
         if old == new:
@@ -129,6 +141,7 @@ def compare(before, after, *, manual=None):
             notes.append("New registration")
             if not hidden(new):
                 notes.extend(review_flags({}, manifest(new)))
+                programs.extend(program_rows(plugin, {}, manifest(new)))
                 names = git("ls-tree", "-r", "--name-only", "-z", f"{new['commit']}:{new['path']}").split(
                     b"\0"
                 )
@@ -160,6 +173,7 @@ def compare(before, after, *, manual=None):
                     errors.append(f"{plugin} — {reason}")
                     notes.append(reason)
                 notes.extend(update_flags(old, new))
+                programs.extend(program_rows(plugin, manifest(old), manifest(new)))
         link = f"{URL}/commit/{(new or old)['commit']}"
         if old and new and old["commit"] != new["commit"]:
             link = f"{URL}/compare/{old['commit']}..{new['commit']}"
@@ -182,6 +196,17 @@ def compare(before, after, *, manual=None):
         )
     else:
         lines.append("No registration changes.")
+    if programs:
+        lines.extend(
+            [
+                "",
+                "### Prebuilt programs",
+                "",
+                "| Plugin | System | Before | After |",
+                "| --- | --- | --- | --- |",
+                *programs,
+            ]
+        )
     return lines, errors
 
 

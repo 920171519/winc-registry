@@ -40,7 +40,7 @@ Write `plugin.json` as UTF-8 JSON with unique keys. All seven fields below are r
 | Field | Rule |
 | --- | --- |
 | `manifestVersion` | Integer `1`. Registry rejects missing and unknown versions. |
-| `type` | `declarative`. Declare features in `contributes` and omit top-level `main`. The `code` type is reserved and excluded from v1 registration. |
+| `type` | `declarative`. Declare features in `contributes` and omit top-level `main`. The `code` type is accepted from official plugins only. It requires `main`, with an archive from a `winc-plugins` release in `main.binaries` for each supported system on `arm64` and `x64`. |
 | `id` | Globally unique. Use at least two dot-separated segments of lowercase letters, digits, `_` or `-`. The `winc.*` namespace belongs to official plugins. |
 | `name` | Non-empty display name. |
 | `version` | SemVer matching the registration exactly. |
