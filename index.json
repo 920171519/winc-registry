@@ -521,6 +521,37 @@
     },
     {
       "descriptions": {
+        "en-US": "Soothing pastel file icons for Winc (Catppuccin Mocha palette, best for dark themes). A declarative port of catppuccin/vscode-icons."
+      },
+      "detailSha256": "580bdb8a0cc9c8404fac7837c7d98b677c159d84c6f744e46d934bf45f1b96cf",
+      "download": {
+        "filesSha256": "42e39c0319cb99911ebdac47dc35f683fb640a278b236db5e67c535c3cc76c40",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/jaw52/winc-catppuccin-icons/zip/931a09d078ddc2da469d4a4a76bbfd2c43e48635"
+      },
+      "id": "jaw52.catppuccin-icons-mocha",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Catppuccin Icons (Mocha)"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "bc92cf9c0dcd664521c3553c5b5417c4867d2ae2604c3d420d6dcf9aa8a3d27b",
+      "source": {
+        "commit": "931a09d078ddc2da469d4a4a76bbfd2c43e48635",
+        "committedAt": "2026-12-28T10:51:13+08:00",
+        "official": false,
+        "ownerId": "53564781",
+        "path": "plugins/catppuccin-icons-mocha",
+        "repositoryId": "1514533636",
+        "url": "https://github.com/jaw52/winc-catppuccin-icons"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.1031"
+    },
+    {
+      "descriptions": {
         "en-US": "Completion, diagnostics, navigation, rename, hover, inlay hints and semantic highlighting for Zig with the zig-analyzer language server.",
         "zh-CN": "使用 zig-analyzer 语言服务器，为 Zig 提供补全、诊断、跳转、重命名、悬停提示、内联提示和语义高亮。"
       },
@@ -3000,8 +3031,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:10:24+00:00",
-  "registryCommit": "35becb275cb8516b65b46f3fb5633d229b788e7e",
+  "publishedAt": "2026-12-28T10:11:13+00:00",
+  "registryCommit": "f7ce11e747b455a99efe77873d82892bc3270509",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
