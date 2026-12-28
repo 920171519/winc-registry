@@ -58,3 +58,16 @@ def validate_manifest(manifest, *, official=False):
         raise ValueError(f"Invalid plugin manifest — {error.json_path}: {error.message}")
     if manifest["type"] == "code":
         validate_programs(manifest)
+
+
+def program_rows(plugin, old, new):
+    before, after = (item.get("main", {}).get("binaries", {}) for item in (old, new))
+    rows = []
+    for target in sorted(before.keys() | after.keys()):
+        if before.get(target) != after.get(target):
+            cells = [
+                f"{item['url']}<br>`{item['sha256']}`" if item else "—"
+                for item in (before.get(target), after.get(target))
+            ]
+            rows.append(f"| `{plugin}` | {target} | {' | '.join(cells)} |")
+    return rows

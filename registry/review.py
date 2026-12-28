@@ -26,6 +26,7 @@ from .build import (
     write_catalog,
 )
 from .catalog import OWNER_ID, REPOSITORY_ID, URL, encode, policy, sha
+from .manifest import program_rows
 from .release import check_versions, published
 
 
@@ -75,19 +76,6 @@ def review_flags(old, new):
     ):
         flags.append("Commands or tools")
     return flags
-
-
-def program_rows(plugin, old, new):
-    before, after = (item.get("main", {}).get("binaries", {}) for item in (old, new))
-    rows = []
-    for target in sorted(before.keys() | after.keys()):
-        if before.get(target) != after.get(target):
-            cells = [
-                f"{item['url']}<br>`{item['sha256']}`" if item else "—"
-                for item in (before.get(target), after.get(target))
-            ]
-            rows.append(f"| `{plugin}` | {target} | {' | '.join(cells)} |")
-    return rows
 
 
 def source_changed(old, new):
@@ -196,18 +184,7 @@ def compare(before, after, *, manual=None):
         )
     else:
         lines.append("No registration changes.")
-    if programs:
-        lines.extend(
-            [
-                "",
-                "### Prebuilt programs",
-                "",
-                "| Plugin | System | Before | After |",
-                "| --- | --- | --- | --- |",
-                *programs,
-            ]
-        )
-    return lines, errors
+    return lines, programs, errors
 
 
 def upstream_report(current):
@@ -394,10 +371,10 @@ def run(action, lines, *, candidate=None, upstream=False, complete=False, verifi
         ):
             raise ValueError("Changing official or community ownership is not permitted")
         manual = set()
-        report, errors = compare(old_official, new_official, manual=manual)
+        report, programs, errors = compare(old_official, new_official, manual=manual)
         old_community = {name: reg for name, reg in before.items() if reg["repository"] != REPOSITORY}
         new_community = {name: reg for name, reg in current.items() if reg["repository"] != REPOSITORY}
-        rows, community_errors = community.compare(old_community, new_community)
+        rows, community_programs, community_errors = community.compare(old_community, new_community)
         if rows:
             report.extend(
                 [
@@ -407,6 +384,17 @@ def run(action, lines, *, candidate=None, upstream=False, complete=False, verifi
                     "| Plugin | Before | After | Review |",
                     "| --- | --- | --- | --- |",
                     *rows,
+                ]
+            )
+        if programs := programs + community_programs:
+            report.extend(
+                [
+                    "",
+                    "### Prebuilt programs",
+                    "",
+                    "| Plugin | System | Before | After |",
+                    "| --- | --- | --- | --- |",
+                    *programs,
                 ]
             )
         errors.extend(community_errors)
