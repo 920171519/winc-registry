@@ -2,7 +2,7 @@
 
 [English](README.md) · 简体中文 · [收录指南](../../.github/CONTRIBUTING.zh-CN.md)
 
-Winc Registry 收录声明式插件。[清单规范](../../schemas/plugin.schema.json)定义插件的基本信息和功能，[注册规范](../../schemas/registration.schema.json)定义如何固定插件来源。
+Winc Registry 收录声明式插件和代码插件。[清单规范](../../schemas/plugin.schema.json)定义插件的基本信息和功能，[注册规范](../../schemas/registration.schema.json)定义如何固定插件来源。
 
 ## 仓库结构
 
@@ -40,7 +40,7 @@ plugins/
 | 字段 | 规则 |
 | --- | --- |
 | `manifestVersion` | 整数 `1`。缺失或未知版本会被拒绝。 |
-| `type` | 填写 `declarative`，通过 `contributes` 声明功能，禁止顶层 `main`。`code` 类型仅限官方插件使用，须填写 `main`，并在 `main.binaries` 中为每个支持的系统提供 `arm64` 和 `x64` 两种架构的压缩包，来自 `winc-plugins` 的 Release。 |
+| `type` | `declarative` 或 `code`。声明式插件通过 `contributes` 声明功能，禁止顶层 `main`。代码插件须填写 `main`，并遵守[代码插件规则](#代码插件)。 |
 | `id` | 全局唯一。至少两段，用英文句点分隔。每段由小写字母、数字、`_` 或 `-` 组成。`winc.*` 仅供官方插件使用。 |
 | `name` | 非空的显示名称。 |
 | `version` | SemVer 版本，必须与注册文件完全一致。 |
@@ -48,6 +48,16 @@ plugins/
 | `license` | 非空许可证声明，最长 512 个字符。优先使用 SPDX 表达式。 |
 
 可选字段包括 `description`、`permissions`、`platforms`、`requires`、`categories` 和 `contributes`。贡献类型须在清单规范中列出。Registry 在插件详情中保留原始清单。索引按原样列出 `categories`，Winc 的插件页面按它筛选。
+
+## 代码插件
+
+代码插件会在用户的电脑上运行预编译程序。`main.binaries` 为每个支持的系统列出 `arm64` 和 `x64` 两种架构的 ZIP 压缩包，包含 `url`、`sha256` 和 `size`。
+
+- 压缩包须发布在注册仓库的 GitHub Release 中。
+- 程序的完整源码须在同一仓库中，压缩包由 GitHub Actions 从该源码构建。在收录 PR 中附上构建记录的链接。
+- 在 README 中说明程序读取、保存和发送给其他服务的数据。
+
+社区代码插件会显示在 0.4.0 之后版本的 Winc 市场中，且不能作为其他插件的 `replacement`。
 
 ## 多语言插件介绍
 
@@ -65,10 +75,10 @@ plugins/
 
 每份注册文件用完整提交 SHA 固定插件目录。已发布版本的文件内容不得变更。GitHub 所有者和仓库的数字 ID 均不变时，改名保留原身份。转交须提供授权证明、原 ID 和更高版本。下架、封禁与恢复规则见[插件状态与维护权](../../.github/CONTRIBUTING.zh-CN.md#插件状态与维护权)。
 
-Winc 从可信来源读取 `index.json`（最大 16 MiB），下载指定提交的 GitHub 源码归档，核对 `source.path` 的[文件摘要](../publication.zh-CN.md#索引格式)，只安装该目录。插件无需单独发布 GitHub Release 或上传安装包。客户端须拒绝非法路径、重复文件、链接和摘要不一致的内容。单独读取详情文件时，先核验 `detailSha256`。
+Winc 从可信来源读取 `index.json`（最大 16 MiB），下载指定提交的 GitHub 源码归档，核对 `source.path` 的[文件摘要](../publication.zh-CN.md#索引格式)，只安装该目录。声明式插件无需发布 GitHub Release 或上传安装包。安装代码插件时，Winc 还会下载适用于当前系统的程序，并核对大小和 SHA-256。客户端须拒绝非法路径、重复文件、链接和摘要不一致的内容。单独读取详情文件时，先核验 `detailSha256`。
 
 ## 校验职责
 
 - Registry 核验仓库身份、提交历史、版本一致性、清单结构、必需文件、翻译文件，以及主题、语法片段、代码片段、界面语言、文件图标和按钮图标的引用。构建时校验索引和文件摘要，不运行插件命令。
-- 维护者审核来源、许可证、命令、权限和外部依赖。
+- 维护者审核来源、许可证、命令、权限、预编译程序和外部依赖。
 - Winc 加载插件时检查运行条件、兼容性和本机工具。
