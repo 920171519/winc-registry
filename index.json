@@ -574,6 +574,40 @@
       "winc": ">=0.3.1030"
     },
     {
+      "descriptions": {
+        "en-US": "Select a variable to log its value on the next line in JavaScript, TypeScript, Python, Rust or Go.",
+        "zh-CN": "选中变量，在下一行插入调试日志。支持 JS、TS、Python、Rust 和 Go。"
+      },
+      "detailSha256": "c0b911ec66a763f7a1c8c0051f0d7cc2392cd3dbc9c6a040046c0ac69a820168",
+      "download": {
+        "filesSha256": "4c49700128fa5977e3d7f62dc3e80d8e2e2121dc86da1e3c4568737d0f6949c5",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/cyhndaugust/winc-plugins/zip/0d6d7fe479061592e38bc733f7df56c0e646e4e6"
+      },
+      "id": "im7daniel.smart-console",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Smart Console"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "85e8a880bb57e1f56bc7d92a6c2e02a152c4349a426f4fe5a11fdec2b61b0cde",
+      "source": {
+        "commit": "0d6d7fe479061592e38bc733f7df56c0e646e4e6",
+        "committedAt": "2026-12-28T12:34:40+08:00",
+        "official": false,
+        "ownerId": "129363137",
+        "path": "plugins/smart-console",
+        "repositoryId": "1514410645",
+        "url": "https://github.com/cyhndaugust/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.3.1030"
+    },
+    {
       "categories": [
         "themes"
       ],
@@ -3250,8 +3284,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:35:48+00:00",
-  "registryCommit": "0f2df28c06d37ef80e0a1faa0cfc5c2e0cf347c4",
+  "publishedAt": "2026-12-28T10:37:08+00:00",
+  "registryCommit": "2eede5c4d5c3559bc17b295624b6148e2689338e",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
