@@ -4,6 +4,7 @@ repository_id = 1509828301
 path = "plugins/odin"
 version = "0.1.0"
 commit = "42731b8e3628ddf3a96584b90f034b3215fbe506"
+categories = ["languages", "formatters"]
 
 [[authors]]
 name = "dunkbing"

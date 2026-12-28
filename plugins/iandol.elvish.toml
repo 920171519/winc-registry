@@ -4,6 +4,7 @@ repository_id = 1508315151
 path = "plugins/elvish"
 version = "1.0.2"
 commit = "3253cfb4a3353c58930d429a971f628f9c305899"
+categories = ["languages", "snippets"]
 
 [[authors]]
 name = "Ian Max Andolina"

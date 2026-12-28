@@ -4,6 +4,7 @@ repository_id = 1502786119
 path = "plugins/foam"
 version = "0.3.0"
 commit = "6c56ffca087368eea22c3c1a16030f67cf0798ca"
+categories = ["tools"]
 
 [[authors]]
 name = "licoded"

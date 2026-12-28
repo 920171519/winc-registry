@@ -4,6 +4,7 @@ repository_id = 1512506542
 path = "plugins/angular"
 version = "0.1.0"
 commit = "daf4fa4bd616b73a9f3563f3301e35153dee3e6b"
+categories = ["languages"]
 
 [[authors]]
 name = "2286721642"

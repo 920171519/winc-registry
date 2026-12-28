@@ -4,6 +4,7 @@ repository_id = 1504032695
 path = "plugins/webdav-sync"
 version = "1.0.1"
 commit = "3d836402ea11e099a5da357721edabe3543473b6"
+categories = ["tools"]
 
 [[authors]]
 name = "Atticus6"

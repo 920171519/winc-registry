@@ -4,6 +4,7 @@ repository_id = 1509712287
 path = "plugins/dark-plus"
 version = "0.1.0"
 commit = "1f478f1e1f26bbcca2259da5ae9e358f414e9dc1"
+categories = ["themes"]
 
 [[authors]]
 name = "DBin_K"

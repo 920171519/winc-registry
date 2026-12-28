@@ -4,6 +4,7 @@ repository_id = 1504863767
 path = "plugins/french-pack"
 version = "1.0.0"
 commit = "c1d4179f466d23434801238c8c9fd5c9da986e45"
+categories = ["localizations"]
 
 [[authors]]
 name = "Tony Bengué"

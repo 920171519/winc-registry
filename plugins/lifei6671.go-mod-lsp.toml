@@ -4,3 +4,4 @@ repository_id = 1502037735
 path = "plugins/winc"
 version = "0.1.2"
 commit = "0670b35d1cf55699209ef1bdadeb22fbda4e0171"
+categories = ["languages"]

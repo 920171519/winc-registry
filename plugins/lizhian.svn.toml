@@ -4,6 +4,7 @@ repository_id = 1503061600
 path = "plugins/winc-svn-plugin"
 version = "1.3.2"
 commit = "4a18b216acdf8ac4e61020d46b17b3015ca545f9"
+categories = ["source-control"]
 
 [[authors]]
 name = "lizhian"

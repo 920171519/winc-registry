@@ -4,6 +4,7 @@ repository_id = 1502656822
 path = "plugins/MarpForWinc"
 version = "0.3.0"
 commit = "75d169a3b4628d883b8664515feeb9a738c38553"
+categories = ["tools"]
 
 [[authors]]
 name = "Ahmet Safa BAŞARA"

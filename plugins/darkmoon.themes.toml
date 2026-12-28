@@ -4,6 +4,7 @@ repository_id = 1505210013
 path = "plugins/dark-moon"
 version = "0.1.1"
 commit = "c0a9a698fafed2ffccb1f89acf559157be9cf4fa"
+categories = ["themes"]
 
 [[authors]]
 name = "MosaicAccount"
