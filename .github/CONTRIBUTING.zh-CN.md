@@ -4,7 +4,7 @@
 
 ## 首次收录
 
-1. 在公开的 GitHub 仓库中，将 `plugin.json`、`README.md`、`LICENSE` 和所有引用文件放在 `plugins/<目录名>/` 下。清单遵循 [v1 声明式插件规范](../docs/plugins/README.zh-CN.md)。
+1. 在公开的 GitHub 仓库中，将 `plugin.json`、`README.md`、`LICENSE` 和所有引用文件放在 `plugins/<目录名>/` 下。清单遵循 [v1 插件规范](../docs/plugins/README.zh-CN.md)。代码插件还须遵守[代码插件规则](../docs/plugins/README.zh-CN.md#代码插件)。
 2. 将插件合入默认分支，复制完整提交 SHA。
 3. 在本仓库为每个插件单独提交一个 PR，新增 `plugins/<id>.toml`，附上上游提交链接，说明插件运行的命令、申请的权限和依赖的工具。
 

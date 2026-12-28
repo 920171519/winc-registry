@@ -140,7 +140,7 @@ def describe(registration, files, committed_at):
     validate_files(files)
     manifest = parse_manifest(files["plugin.json"])
     official = reg["repository"] == REPOSITORY
-    validate_manifest(manifest, official=official)
+    validate_manifest(manifest, repository=reg["repository"])
     if (
         manifest["version"] != reg["version"]
         or not PLUGIN_ID.fullmatch(manifest["id"])
@@ -361,4 +361,9 @@ def verify(root, expected=None, *, historical=False, reused=None):
             replacement not in published_entries or published_entries[replacement].get("status") != "active"
         ):
             raise ValueError("The replacement plugin must be active")
+        if replacement and (
+            published_entries[replacement]["kind"] == "code"
+            and not published_entries[replacement]["source"]["official"]
+        ):
+            raise ValueError("The replacement cannot be a community code plugin")
     return digest, index
