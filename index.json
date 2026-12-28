@@ -575,6 +575,41 @@
     },
     {
       "descriptions": {
+        "en-US": "Open a file’s folder or project in your preferred macOS terminal.",
+        "zh-CN": "用指定的 macOS 终端打开文件所在目录或项目目录。"
+      },
+      "detailSha256": "3584ff53acee2da45dd35d37589d777cbf4175ef0f251c87a8b2486c5a0f2347",
+      "download": {
+        "filesSha256": "16966b5a9f5e94518372eb40a724963aa5d8246b85dfea35ada37c76203d39c9",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/cyhndaugust/winc-plugins/zip/3c75ac1d4871ec878ad1c522260f3508097b3733"
+      },
+      "id": "im7daniel.open-with-terminal",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Open with Terminal",
+        "zh-CN": "在终端打开"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "21bc319f5758bdd6b1b862874874766f1c7f9ade645a72e8d0a1976e00e17f37",
+      "source": {
+        "commit": "3c75ac1d4871ec878ad1c522260f3508097b3733",
+        "committedAt": "2026-12-28T14:35:43+08:00",
+        "official": false,
+        "ownerId": "129363137",
+        "path": "plugins/open-with-terminal",
+        "repositoryId": "1514410645",
+        "url": "https://github.com/cyhndaugust/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.3.1030"
+    },
+    {
+      "descriptions": {
         "en-US": "Select a variable to log its value on the next line in JavaScript, TypeScript, Python, Rust or Go.",
         "zh-CN": "选中变量，在下一行插入调试日志。支持 JS、TS、Python、Rust 和 Go。"
       },
@@ -3284,8 +3319,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:37:08+00:00",
-  "registryCommit": "2eede5c4d5c3559bc17b295624b6148e2689338e",
+  "publishedAt": "2026-12-28T10:38:04+00:00",
+  "registryCommit": "90d14161d9e15b2bca71e996a338c43176c345dc",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
