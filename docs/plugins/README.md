@@ -2,7 +2,7 @@
 
 English · [简体中文](README.zh-CN.md) · [Registration guide](../../.github/CONTRIBUTING.md)
 
-Winc Registry accepts declarative plugins. The [manifest schema](../../schemas/plugin.schema.json) defines the plugin’s metadata and contributions. The [registration schema](../../schemas/registration.schema.json) defines how the registry pins the source.
+Winc Registry accepts declarative and code plugins. The [manifest schema](../../schemas/plugin.schema.json) defines the plugin’s metadata and contributions. The [registration schema](../../schemas/registration.schema.json) defines how the registry pins the source.
 
 ## Repository layout
 
@@ -40,14 +40,24 @@ Write `plugin.json` as UTF-8 JSON with unique keys. All seven fields below are r
 | Field | Rule |
 | --- | --- |
 | `manifestVersion` | Integer `1`. Registry rejects missing and unknown versions. |
-| `type` | `declarative`. Declare features in `contributes` and omit top-level `main`. The `code` type is accepted from official plugins only. It requires `main`, with an archive from a `winc-plugins` release in `main.binaries` for each supported system on `arm64` and `x64`. |
+| `type` | `declarative` or `code`. A declarative plugin declares features in `contributes` and omits top-level `main`. A code plugin requires `main` and follows the [code plugin rules](#code-plugins). |
 | `id` | Globally unique. Use at least two dot-separated segments of lowercase letters, digits, `_` or `-`. The `winc.*` namespace belongs to official plugins. |
 | `name` | Non-empty display name. |
 | `version` | SemVer matching the registration exactly. |
 | `winc` | Comma-separated version constraints. All must match. Use `>=`, `>`, `<=`, `<` or `=` with a full SemVer. A bare version requires an exact match. |
 | `license` | Non-empty license declaration, at most 512 characters. Use an SPDX expression when available. |
 
-Optional fields include `description`, `permissions`, `platforms`, `requires`, `categories` and `contributes`. Each contribution type must appear in the schema. Registry stores the original manifest in the plugin details. The index lists `categories` as written, and the Plugins page of Winc filters by them.
+Optional fields include `description`, `permissions`, `platforms`, `requires`, `categories` and `contributes`. Each contribution type must appear in the schema. Registry stores the original manifest in the plugin details. Winc filters plugins by the index’s `categories`. A plugin may belong to several categories. The index uses the manifest’s non-empty list first. When the list is missing or empty, the registration can supply fallback categories. The lists are never combined.
+
+## Code plugins
+
+A code plugin runs a prebuilt program on the user’s computer. `main.binaries` lists one ZIP archive for each supported system on `arm64` and `x64`, with its `url`, `sha256` and `size`.
+
+- Publish the archives in a GitHub release of the registered repository.
+- Keep the complete source of the program in the same repository and build the archives from it with GitHub Actions. Link the workflow run in the registration PR.
+- Describe the data the program reads, stores and sends to other services in the README.
+
+Community code plugins appear in the marketplace of Winc versions later than 0.4.0. They cannot be the `replacement` of another plugin.
 
 ## Localized descriptions
 
@@ -65,10 +75,10 @@ List authors explicitly in the registration. Repository ownership and commit his
 
 Each registration pins a directory to a full commit SHA. Published versions cannot change file contents. A repository rename preserves identity when both GitHub IDs match. A transfer requires proof of authorization, the previous IDs and a higher version. See [plugin status and ownership](../../.github/CONTRIBUTING.md#plugin-status-and-ownership) for withdrawals, revocations and restoration.
 
-Winc reads a trusted `index.json` (16 MiB maximum), downloads the pinned GitHub source archive and verifies the [file digest](../publication.md#catalog-format) for `source.path`. Only that directory is installed. No separate GitHub Release or package upload is required. Reject unsafe paths, duplicate files, links and digest mismatches. Verify `detailSha256` before using a separate detail file.
+Winc reads a trusted `index.json` (16 MiB maximum), downloads the pinned GitHub source archive and verifies the [file digest](../publication.md#catalog-format) for `source.path`. Only that directory is installed. A declarative plugin needs no GitHub release or package upload. For a code plugin, Winc also downloads the program for the current system and verifies its size and SHA-256. Reject unsafe paths, duplicate files, links and digest mismatches. Verify `detailSha256` before using a separate detail file.
 
 ## Validation
 
 - Registry checks repository identity, commit history, version consistency, manifest structure, required files, translations and references to themes, grammar fragments, snippets, interface languages, file icons and button icons. It verifies catalog and file digests without running plugin commands.
-- Maintainers review the source, license, commands, permissions and external dependencies.
+- Maintainers review the source, license, commands, permissions, prebuilt programs and external dependencies.
 - Winc checks runtime constraints, compatibility and local tools when loading a plugin.

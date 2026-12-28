@@ -140,7 +140,7 @@ def describe(registration, files, committed_at):
     validate_files(files)
     manifest = parse_manifest(files["plugin.json"])
     official = reg["repository"] == REPOSITORY
-    validate_manifest(manifest, official=official)
+    validate_manifest(manifest, repository=reg["repository"])
     if (
         manifest["version"] != reg["version"]
         or not PLUGIN_ID.fullmatch(manifest["id"])
@@ -199,6 +199,9 @@ def describe(registration, files, committed_at):
         "files": {name: sha(content) for name, content in files.items()},
     }
     raw = encode(details)
+    categories = manifest.get("categories")
+    if not categories and "categories" in reg:
+        categories = reg["categories"]
     item = {
         **policy(reg),
         "registrationSha256": sha(registration.encode()),
@@ -208,7 +211,7 @@ def describe(registration, files, committed_at):
         "names": localize(manifest["name"], locales),
         "descriptions": localize(manifest.get("description", ""), locales),
         "platforms": manifest.get("platforms", []),
-        **({"categories": manifest["categories"]} if "categories" in manifest else {}),
+        **({"categories": categories} if categories is not None else {}),
         "permissions": sorted(
             {p if isinstance(p, str) else p["kind"] for p in manifest.get("permissions", [])}
         ),
@@ -361,4 +364,9 @@ def verify(root, expected=None, *, historical=False, reused=None):
             replacement not in published_entries or published_entries[replacement].get("status") != "active"
         ):
             raise ValueError("The replacement plugin must be active")
+        if replacement and (
+            published_entries[replacement]["kind"] == "code"
+            and not published_entries[replacement]["source"]["official"]
+        ):
+            raise ValueError("The replacement cannot be a community code plugin")
     return digest, index

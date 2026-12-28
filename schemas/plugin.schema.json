@@ -114,9 +114,9 @@
             "required": ["url", "sha256", "size"],
             "properties": {
               "url": {
-                "description": "A ZIP archive in a release of the official plugin repository.",
+                "description": "A ZIP archive in a release of the plugin repository.",
                 "type": "string",
-                "pattern": "^https://github\\.com/DEEIX-AI/winc-plugins/releases/download/native-v[0-9A-Za-z._-]+/[0-9A-Za-z._-]+\\.zip$"
+                "pattern": "^https://github\\.com/[0-9A-Za-z-]+/[0-9A-Za-z._-]+/releases/download/[0-9A-Za-z._-]+/[0-9A-Za-z._-]+\\.zip$"
               },
               "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
               "size": { "type": "integer", "minimum": 1, "maximum": 268435456 }
