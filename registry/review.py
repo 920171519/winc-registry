@@ -26,6 +26,7 @@ from .build import (
     write_catalog,
 )
 from .catalog import OWNER_ID, REPOSITORY_ID, URL, encode, policy, sha
+from .manifest import program_rows
 from .release import check_versions, published
 
 
@@ -56,9 +57,8 @@ def manifest(reg):
 
 def review_flags(old, new):
     flags = []
-    if "main" in old or "main" in new:
-        flags.append("Unsupported main entry")
     for key, label in (
+        ("main", "Main program"),
         ("permissions", "Permissions"),
         ("requires", "Dependencies"),
         ("platforms", "Platforms"),
@@ -119,7 +119,7 @@ def update_flags(old, new):
 
 
 def compare(before, after, *, manual=None):
-    rows, errors = [], []
+    rows, programs, errors = [], [], []
     for plugin in sorted(before.keys() | after.keys()):
         old, new = before.get(plugin), after.get(plugin)
         if old == new:
@@ -129,6 +129,7 @@ def compare(before, after, *, manual=None):
             notes.append("New registration")
             if not hidden(new):
                 notes.extend(review_flags({}, manifest(new)))
+                programs.extend(program_rows(plugin, {}, manifest(new)))
                 names = git("ls-tree", "-r", "--name-only", "-z", f"{new['commit']}:{new['path']}").split(
                     b"\0"
                 )
@@ -160,6 +161,7 @@ def compare(before, after, *, manual=None):
                     errors.append(f"{plugin} — {reason}")
                     notes.append(reason)
                 notes.extend(update_flags(old, new))
+                programs.extend(program_rows(plugin, manifest(old), manifest(new)))
         link = f"{URL}/commit/{(new or old)['commit']}"
         if old and new and old["commit"] != new["commit"]:
             link = f"{URL}/compare/{old['commit']}..{new['commit']}"
@@ -182,7 +184,7 @@ def compare(before, after, *, manual=None):
         )
     else:
         lines.append("No registration changes.")
-    return lines, errors
+    return lines, programs, errors
 
 
 def upstream_report(current):
@@ -369,10 +371,10 @@ def run(action, lines, *, candidate=None, upstream=False, complete=False, verifi
         ):
             raise ValueError("Changing official or community ownership is not permitted")
         manual = set()
-        report, errors = compare(old_official, new_official, manual=manual)
+        report, programs, errors = compare(old_official, new_official, manual=manual)
         old_community = {name: reg for name, reg in before.items() if reg["repository"] != REPOSITORY}
         new_community = {name: reg for name, reg in current.items() if reg["repository"] != REPOSITORY}
-        rows, community_errors = community.compare(old_community, new_community)
+        rows, community_programs, community_errors = community.compare(old_community, new_community)
         if rows:
             report.extend(
                 [
@@ -382,6 +384,17 @@ def run(action, lines, *, candidate=None, upstream=False, complete=False, verifi
                     "| Plugin | Before | After | Review |",
                     "| --- | --- | --- | --- |",
                     *rows,
+                ]
+            )
+        if programs := programs + community_programs:
+            report.extend(
+                [
+                    "",
+                    "### Prebuilt programs",
+                    "",
+                    "| Plugin | System | Before | After |",
+                    "| --- | --- | --- | --- |",
+                    *programs,
                 ]
             )
         errors.extend(community_errors)

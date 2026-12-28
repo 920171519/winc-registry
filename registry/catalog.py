@@ -96,7 +96,7 @@ def validate_references(manifest, files, locales):
     paths.extend(item["icon"] for item in contributes.get("fileIcons", []))
     paths.extend(
         item["icon"]
-        for item in contributes.get("buttons", [])
+        for item in contributes.get("buttons", []) + contributes.get("pages", [])
         if "icon" in item and not item["icon"].startswith("winc:")
     )
     for path in paths:
@@ -139,7 +139,8 @@ def describe(registration, files, committed_at):
         raise ValueError("Invalid embedded registration")
     validate_files(files)
     manifest = parse_manifest(files["plugin.json"])
-    validate_manifest(manifest)
+    official = reg["repository"] == REPOSITORY
+    validate_manifest(manifest, repository=reg["repository"])
     if (
         manifest["version"] != reg["version"]
         or not PLUGIN_ID.fullmatch(manifest["id"])
@@ -149,7 +150,6 @@ def describe(registration, files, committed_at):
     kind = manifest["type"]
     if datetime.fromisoformat(committed_at).tzinfo is None:
         raise ValueError("Missing commit timezone")
-    official = reg["repository"] == REPOSITORY
     source = {
         "ownerId": str(OWNER_ID if official else reg["owner_id"]),
         "repositoryId": str(REPOSITORY_ID if official else reg["repository_id"]),
@@ -361,4 +361,9 @@ def verify(root, expected=None, *, historical=False, reused=None):
             replacement not in published_entries or published_entries[replacement].get("status") != "active"
         ):
             raise ValueError("The replacement plugin must be active")
+        if replacement and (
+            published_entries[replacement]["kind"] == "code"
+            and not published_entries[replacement]["source"]["official"]
+        ):
+            raise ValueError("The replacement cannot be a community code plugin")
     return digest, index
