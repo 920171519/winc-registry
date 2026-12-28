@@ -316,6 +316,39 @@
     },
     {
       "descriptions": {
+        "en-US": "Shows the Catppuccin Latte file icons in the file tree, editor tabs, quick open and search results.",
+        "zh-CN": "在文件树、编辑器标签页、快速打开与搜索结果中显示 Catppuccin Latte 文件图标。"
+      },
+      "detailSha256": "4d19dfcbc8e535ee5faaed0469e9b6ec3b11874df8b4d4abf151ddbae7f9122f",
+      "download": {
+        "filesSha256": "8b90ab78d46621523c0e486f4f86ab85885c69d44a595327d2b7f8268311747c",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/deretame/winc-plugin-catppuccin-latte-icons/zip/f4f2de4f5380567f40aa156938c14e736e1ce4ca"
+      },
+      "id": "deretame.catppuccin-latte-icons",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Catppuccin Latte Icons",
+        "zh-CN": "Catppuccin Latte 图标"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "4dc03cdf9e8b0f9bbc6ca8fc9f7c5464e243f95d4544dc157faa3feefcde072e",
+      "source": {
+        "commit": "f4f2de4f5380567f40aa156938c14e736e1ce4ca",
+        "committedAt": "2026-12-28T09:40:18+08:00",
+        "official": false,
+        "ownerId": "81013544",
+        "path": "plugins/catppuccin-latte-icons",
+        "repositoryId": "1514468844",
+        "url": "https://github.com/deretame/winc-plugin-catppuccin-latte-icons"
+      },
+      "status": "active",
+      "version": "1.0.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "descriptions": {
         "en-US": "C and C++ language server, project index, lint and formatting with clice.",
         "zh-CN": "使用 clice 提供 C/C++ 语言服务器、项目索引、lint 与格式化。"
       },
@@ -453,11 +486,11 @@
         "en-US": "Format 62 file types including web, Java, SQL and Python. Optional fixes. Requires Node.js 24.15+.",
         "zh-CN": "格式化前端、Java、SQL、Python 等 62 种文件，支持保存时格式化与可选修复。需要 Node.js 24.15+。"
       },
-      "detailSha256": "1b794c636cc5e88813b5041ce6f1c4df999ce76c439440a6b32117696f7cedd0",
+      "detailSha256": "4886448b8e8808e0fd565c7418a9c3e9af021f80aa4302b3309a4a50e0488cc3",
       "download": {
-        "filesSha256": "2d467417492222e6b2b2c7e332139f4f8676bd03a62ea599b254cc86ab727e70",
+        "filesSha256": "71f81643bf138a2a7bc4ec8ec9b96611795fea21bc0c32d3373dfa0cd40d3786",
         "type": "github-archive",
-        "url": "https://codeload.github.com/szymczykx/winc-formatter/zip/df5792425ddeef1a9b4a6c0e124c589619373ecb"
+        "url": "https://codeload.github.com/szymczykx/winc-formatter/zip/22c056da6e2e12c4bdd39b09d3f1b2b388f117f6"
       },
       "id": "iks.formatter",
       "kind": "declarative",
@@ -468,12 +501,14 @@
         "process"
       ],
       "platforms": [
-        "macos"
+        "macos",
+        "linux",
+        "windows"
       ],
-      "registrationSha256": "1f633c6127fd7150278a1848b6dc2a0c1c474062c4d6daa5c231bfd6d2ee2adb",
+      "registrationSha256": "67e6ee39dec5312ddab6eca055025c517b86a4b33ba09eec9a26e2e605925cfe",
       "source": {
-        "commit": "df5792425ddeef1a9b4a6c0e124c589619373ecb",
-        "committedAt": "2026-12-27T08:17:32+08:00",
+        "commit": "22c056da6e2e12c4bdd39b09d3f1b2b388f117f6",
+        "committedAt": "2026-12-28T09:51:05+08:00",
         "official": false,
         "ownerId": "63205283",
         "path": "plugins/formatter",
@@ -481,7 +516,7 @@
         "url": "https://github.com/szymczykx/winc-formatter"
       },
       "status": "active",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "winc": ">=0.3.1030"
     },
     {
@@ -695,11 +730,11 @@
       "descriptions": {
         "en-US": "Russian (ru-RU) interface localization for Winc."
       },
-      "detailSha256": "2c6884a64e4b64b97c4f27c9340d9236e44a16f1613266f0fcf63a3ff9231e63",
+      "detailSha256": "0e93357b9ac909b31239f9e8134b5a9d5031715776350e5fc1b54b749c9485f4",
       "download": {
-        "filesSha256": "12043f934b4517045f6c663c22f1c3fc54f5dd61e2d366bd0991689cded96211",
+        "filesSha256": "11fad8fbfe6bfcd4fbda6f68439bdf16d5d44fb5fb02c84b4d2fe71a9348477e",
         "type": "github-archive",
-        "url": "https://codeload.github.com/NeroWolfe75/winc-russian/zip/6436d767915017381b19ae4c58d72334a6a48b83"
+        "url": "https://codeload.github.com/NeroWolfe75/winc-russian/zip/8271ab5b15a99e28c16b3e8318e9b4a2d36712a2"
       },
       "id": "nerowolfe75.russian",
       "kind": "declarative",
@@ -708,10 +743,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "c39f00a8cd0c60050c1a138bf30e7337a8a532ba47ebcfd135de245a3d3e1590",
+      "registrationSha256": "e76319161da63c45994f57fedee0c9447858a40a5c2ceca9b6fefa499c3aba3c",
       "source": {
-        "commit": "6436d767915017381b19ae4c58d72334a6a48b83",
-        "committedAt": "2026-12-22T20:58:22+06:00",
+        "commit": "8271ab5b15a99e28c16b3e8318e9b4a2d36712a2",
+        "committedAt": "2026-12-28T11:59:44+06:00",
         "official": false,
         "ownerId": "311538264",
         "path": "plugins/russian",
@@ -719,8 +754,8 @@
         "url": "https://github.com/NeroWolfe75/winc-russian"
       },
       "status": "active",
-      "version": "1.3.0",
-      "winc": ">=0.3.978"
+      "version": "1.4.0",
+      "winc": ">=0.4.0"
     },
     {
       "descriptions": {
@@ -2965,8 +3000,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-27T23:58:36+00:00",
-  "registryCommit": "92dd951ce479dcbad9742ac56cf85f1c79827d45",
+  "publishedAt": "2026-12-28T10:10:24+00:00",
+  "registryCommit": "35becb275cb8516b65b46f3fb5633d229b788e7e",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
