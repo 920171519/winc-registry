@@ -1080,6 +1080,48 @@
       "winc": ">=0.4.0"
     },
     {
+      "descriptions": {
+        "en-US": "Switch between projects in a single Winc window. Group related projects and choose the order within each group.",
+        "zh-CN": "在同一个 Winc 窗口中切换多个项目，按需分组，自定义组内顺序。",
+        "zh-TW": "在同一個 Winc 視窗中切換多個專案，自訂分組及組內順序。"
+      },
+      "detailSha256": "d207fca0b75d1676d2b7be1aeb6b6eb785efc397ee8300581bcffeca14f325af",
+      "download": {
+        "filesSha256": "1ef3cf8d991c86eb1228b77af24a7bb6fcf036114454ea6e69aeb515b891e4f6",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/wave52/winc-project-switcher/zip/e7c26b9ac50a327c42c1f8360a755447c06afc06"
+      },
+      "id": "onewindow.project-switcher",
+      "kind": "code",
+      "names": {
+        "en-US": "Project Switcher",
+        "zh-CN": "项目切换器",
+        "zh-TW": "專案切換器"
+      },
+      "permissions": [
+        "file",
+        "process",
+        "projects"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "7ea4fbe4e968961b43bfd1ab550b8e2d261c7646875ab9e5112afc850ba473c9",
+      "source": {
+        "commit": "e7c26b9ac50a327c42c1f8360a755447c06afc06",
+        "committedAt": "2026-12-28T16:16:44+08:00",
+        "official": false,
+        "ownerId": "18577236",
+        "path": "plugins/project-switcher",
+        "repositoryId": "1514814825",
+        "url": "https://github.com/wave52/winc-project-switcher"
+      },
+      "status": "active",
+      "version": "1.4.0",
+      "winc": ">=0.4.0"
+    },
+    {
       "categories": [
         "tools"
       ],
@@ -3358,8 +3400,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:38:53+00:00",
-  "registryCommit": "3ef7583fd7fe469797a470d227639a320e612ea9",
+  "publishedAt": "2026-12-28T10:40:00+00:00",
+  "registryCommit": "30d52cea8f993dac485a4f7542d155b71fa8231b",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
