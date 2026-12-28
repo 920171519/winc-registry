@@ -905,6 +905,40 @@
     },
     {
       "categories": [
+        "themes"
+      ],
+      "descriptions": {
+        "en-US": "An unofficial port of Material Icon Theme for Winc. Matches files by name and extension using a static set of SVG icons."
+      },
+      "detailSha256": "41e9c9100e2617bb2a9eafe888fd89f67446c7203846e526e58b89c939252b21",
+      "download": {
+        "filesSha256": "b30229c5233293d995606518dcae6ead087428715393298a2d24161a57f6dcce",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/M-Kepler/winc-material-icons/zip/dfdb3a51558513c543e5281ae8f2f4d9037e8262"
+      },
+      "id": "m-kepler.material-icons",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Material File Icons for Winc"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "4d165570a6fd28650afa16fa1d03f65b159b3cc4a283a6b9cdc081fe7997da21",
+      "source": {
+        "commit": "dfdb3a51558513c543e5281ae8f2f4d9037e8262",
+        "committedAt": "2026-12-28T12:26:40+08:00",
+        "official": false,
+        "ownerId": "10304170",
+        "path": "plugins/material-icons",
+        "repositoryId": "1514610940",
+        "url": "https://github.com/M-Kepler/winc-material-icons"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "localizations"
       ],
       "descriptions": {
@@ -3216,8 +3250,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:34:56+00:00",
-  "registryCommit": "db4423cf59d935d2196d510c09883f98dd568c44",
+  "publishedAt": "2026-12-28T10:35:48+00:00",
+  "registryCommit": "0f2df28c06d37ef80e0a1faa0cfc5c2e0cf347c4",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
