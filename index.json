@@ -276,6 +276,45 @@
     },
     {
       "categories": [
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "Color bullets and numbers separately in Markdown source.",
+        "zh-CN": "在 Markdown 源码中分别设置无序列表符号和有序列表编号的颜色。"
+      },
+      "detailSha256": "1ba50e55277bc10cbfd7c9908aa9c6f684038203fcb83d3db1e6d92342351bc8",
+      "download": {
+        "filesSha256": "252bd34720c6e4861896e7f7cf28fc3b5a104367121707e091463dbcb9639ad3",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Common-Player/winc-markdown-colors/zip/86586a64e21f1f51cb7fe7ab600b4bc3a4aa586e"
+      },
+      "id": "common-player.markdown-colors",
+      "kind": "code",
+      "names": {
+        "en-US": "Markdown List Colors",
+        "zh-CN": "Markdown 列表配色"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "c7438bf7c722549a844c8ed4ff091d308119b651369482a30460ea780fcd4c10",
+      "source": {
+        "commit": "86586a64e21f1f51cb7fe7ab600b4bc3a4aa586e",
+        "committedAt": "2026-12-27T21:56:39-08:00",
+        "official": false,
+        "ownerId": "83214019",
+        "path": "plugins/markdown-colors",
+        "repositoryId": "1514665330",
+        "url": "https://github.com/Common-Player/winc-markdown-colors"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets"
       ],
@@ -3319,8 +3358,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:38:04+00:00",
-  "registryCommit": "90d14161d9e15b2bca71e996a338c43176c345dc",
+  "publishedAt": "2026-12-28T10:38:53+00:00",
+  "registryCommit": "3ef7583fd7fe469797a470d227639a320e612ea9",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
