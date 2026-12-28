@@ -521,6 +521,37 @@
     },
     {
       "descriptions": {
+        "en-US": "Soothing pastel file icons for Winc (Catppuccin Macchiato palette, best for dark themes). A declarative port of catppuccin/vscode-icons."
+      },
+      "detailSha256": "e23bc5cb7e08c95cce45223537fe6eb43e6fbee4b29bc878cc71cb726b050f35",
+      "download": {
+        "filesSha256": "c72f6539b561207f6ac6ebdae6915e3c19bdde9ecf97048cf8d3c0224cd04b95",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/jaw52/winc-catppuccin-icons/zip/931a09d078ddc2da469d4a4a76bbfd2c43e48635"
+      },
+      "id": "jaw52.catppuccin-icons-macchiato",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Catppuccin Icons (Macchiato)"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "50ef5bee50dd1bae54973589f72658b75399a695314e09d5a6af061666185067",
+      "source": {
+        "commit": "931a09d078ddc2da469d4a4a76bbfd2c43e48635",
+        "committedAt": "2026-12-28T10:51:13+08:00",
+        "official": false,
+        "ownerId": "53564781",
+        "path": "plugins/catppuccin-icons-macchiato",
+        "repositoryId": "1514533636",
+        "url": "https://github.com/jaw52/winc-catppuccin-icons"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.3.1031"
+    },
+    {
+      "descriptions": {
         "en-US": "Soothing pastel file icons for Winc (Catppuccin Mocha palette, best for dark themes). A declarative port of catppuccin/vscode-icons."
       },
       "detailSha256": "580bdb8a0cc9c8404fac7837c7d98b677c159d84c6f744e46d934bf45f1b96cf",
@@ -3031,8 +3062,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:11:13+00:00",
-  "registryCommit": "f7ce11e747b455a99efe77873d82892bc3270509",
+  "publishedAt": "2026-12-28T10:12:33+00:00",
+  "registryCommit": "0e48b789d72e1d16812b239aafc29046726b52b5",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
