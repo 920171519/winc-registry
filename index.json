@@ -1,11 +1,14 @@
 {
   "plugins": [
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Angular language server for Angular templates (*.component.html), using @angular/language-server installed in the project.",
         "zh-CN": "通过项目中的 @angular/language-server 为 Angular 模板（*.component.html）提供语言服务器支持。"
       },
-      "detailSha256": "8d1cefe3817f47ad2ffb9f5624efb8eac9d118132e4cfc08fa5b837ee55959d3",
+      "detailSha256": "865b8a3105ec3235ef95a748fabdcc29b6cc96ab56cb642e7b75636e0d358363",
       "download": {
         "filesSha256": "91ea1abfbfb0d252549fb33145a7fb1e6709ec7b84ef6f32ae46428b35d25aaa",
         "type": "github-archive",
@@ -25,7 +28,7 @@
         "linux",
         "windows"
       ],
-      "registrationSha256": "f18d06b4d9a07ceb9d8ce473e5fee9030bd3a3d7c2b497753299505cdbcec3fe",
+      "registrationSha256": "0b6fe9bc845e726ec9814eef2507462a13c19b37cb814f9c6f8faee5c73e447b",
       "source": {
         "commit": "daf4fa4bd616b73a9f3563f3301e35153dee3e6b",
         "committedAt": "2026-12-26T23:45:39+08:00",
@@ -40,11 +43,16 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "languages",
+        "snippets",
+        "viewers"
+      ],
       "descriptions": {
         "en-US": "Slint syntax highlighting, snippets, language server integration and live preview.",
         "zh-CN": "为 Slint 提供语法高亮、代码片段、语言服务器支持和实时预览。"
       },
-      "detailSha256": "29e990ce6f6e9c249c13e38a57af1fb9f8be2335e101459c66c1c621dee7206e",
+      "detailSha256": "49f64774d22224c2d5049fe1ada14482adb509159c30131e50286d097fa54ac7",
       "download": {
         "filesSha256": "695c40af1a26d400240b84eface907d39f0b36f0642c93d06e31007ee1ec4235",
         "type": "github-archive",
@@ -59,7 +67,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "e12ea43be6f0215183442074bb18ce77f3ebe864cfc85e6ad9e195fdf8764458",
+      "registrationSha256": "2d0773cf8fbd1f6ece82613b7e98efc9a4d8ddc2ea2d67566e4cc45a219f37ea",
       "source": {
         "commit": "832f9616c6b5480728ffd874b41939d6811ff564",
         "committedAt": "2026-12-25T02:21:51+08:00",
@@ -74,11 +82,14 @@
       "winc": ">=0.3.1030,<0.4.0"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Open the print preview window, choose a printer and print settings, then print the whole file (text, PDF, images) or the selected text.",
         "zh-CN": "打开打印预览窗口，选择打印机与打印设置后打印整个文件（文本、PDF、图片）或选中的文本。"
       },
-      "detailSha256": "7cd4366ab68192f5e3953692782454ce29651d683a487ec2064586f143a88d1a",
+      "detailSha256": "a3645c5b3d39a8a258f4976395328cd5ce49539c20ce1bd4f81723d8a7823fe3",
       "download": {
         "filesSha256": "b13a5bdddf5981b90fc608f8ec6ae9107c07b426ea6a027fa12f68ac6e3ea5e0",
         "type": "github-archive",
@@ -96,7 +107,7 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "9ced7f469907cdffa20560e181f896cc154ea3991c5041b39d8ea3f0f9e1668f",
+      "registrationSha256": "8469a6c0cfa8da3423fc7cc05e48159bbb6fc38f44ef9c5d2d037272f2d3889d",
       "source": {
         "commit": "ad79572293fa6b2c4431ac9894a953cccd253739",
         "committedAt": "2026-12-24T09:12:30+08:00",
@@ -111,10 +122,15 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "languages",
+        "debuggers",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Language support for Araba — highlighting, file icons and snippets work out of the box; araba-lsp, commands and debugger need the araba binaries, which are not publicly available yet"
       },
-      "detailSha256": "acd7fb401932e9edb8abe6045584cf82a70d23d920a30e5b8e16ff2776738cd2",
+      "detailSha256": "f7327c080cce1dad17d8c84d7446232e37879dd60df4d45a75c7f9e22044c885",
       "download": {
         "filesSha256": "e4186c2c2eb447ff475d1fef5f49f32fa98de57516af1226116343cf2d2cf4ec",
         "type": "github-archive",
@@ -129,7 +145,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "26edb5ec648ff66ed338475d70620104de99437992a836ccde257509ad0cecf7",
+      "registrationSha256": "6de247f89a220f05b5451094c382fa37439a5ded6ab064c2aa2e872a7fef5f56",
       "source": {
         "commit": "3b12ca976d7d3c0dfa598abb3f37871452a2d4d5",
         "committedAt": "2026-12-27T18:15:12+01:00",
@@ -144,12 +160,15 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Sync Winc user settings and installed plugin files using a WebDAV snapshot.",
         "zh-CN": "通过 WebDAV 快照在设备间同步 Winc 用户配置和已安装插件文件。",
         "zh-Hant": "透過 WebDAV 快照在裝置間同步 Winc 使用者設定和已安裝外掛檔案。"
       },
-      "detailSha256": "ef62d61c685888e89429b5a5ae3ef05d00a34ba7ac0c1a4764cc38049d5943cb",
+      "detailSha256": "f4024f3733ed0c981913c337b7bf47ca8598909fd7a62f4f6cebe1758131c3b7",
       "download": {
         "filesSha256": "788ff007bab433e031f16aabe517f98e414c27a8cecfb06206774cf2d136b587",
         "type": "github-archive",
@@ -166,7 +185,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "d28d804e0c80262ae0fa7e8de4e1fdde4d4cc65891c9a08f9aab2f481f5e23b8",
+      "registrationSha256": "41e107085f317071518338b50179a9fdd0f89d022d0a92d4bdb7451ea26ab6c2",
       "source": {
         "commit": "3d836402ea11e099a5da357721edabe3543473b6",
         "committedAt": "2026-12-21T10:36:58+08:00",
@@ -181,10 +200,13 @@
       "winc": ">=0.3.798"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "VS Code Dark+ colors for Winc."
       },
-      "detailSha256": "20b44ca951e4e5f4463b24c835d063af4e46a9006d37d1d5a9b83cf27bf3561e",
+      "detailSha256": "ccf32d98f4ae2b04ed19005a2a949725bd732b358d9bd0e732c95829ba119aa3",
       "download": {
         "filesSha256": "dc71617e54f5cf44ed3033a8d62d4068674a4804c4e698ee446c750a14c63437",
         "type": "github-archive",
@@ -197,7 +219,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "7012cd29df52a08af29448039a997a6970ae06279d4dc239462a187d8d268545",
+      "registrationSha256": "d3267d1c1b4bba806cd78be63e281b4868cc1e543e3f620cd46bde35ee3faccf",
       "source": {
         "commit": "1f478f1e1f26bbcca2259da5ae9e358f414e9dc1",
         "committedAt": "2026-12-24T14:43:46+08:00",
@@ -212,12 +234,16 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "languages",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Provides syntax diagnostics, JSON Schema validation, completion, and hover documentation for JSON and JSONC. Uses a standalone language server; no VS Code installation required.",
         "zh-CN": "为 JSON 和 JSONC 提供语法诊断、JSON Schema 校验、补全和悬停说明。使用独立语言服务器，无需安装 VS Code。",
         "zh-Hant": "為 JSON 和 JSONC 提供語法診斷、JSON Schema 驗證、補全和懸停說明。使用獨立語言伺服器，無需安裝 VS Code。"
       },
-      "detailSha256": "7c1a2d00cf8c36c9e9eded2c3a1e34addfb9f4d27272d28803812bea49a1679a",
+      "detailSha256": "32369ad74214ec62c1a5ef7c1e99fb14747c17519177d06d0892390dd5d47272",
       "download": {
         "filesSha256": "bf4f0ee7e63fa621ebf4133ed53db9fa20be27523466db34aa86ec32820e00d5",
         "type": "github-archive",
@@ -234,7 +260,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "e45a5aac11db428e675ffe55acdcc89c07fd56380ec3a0163b75c80d1453754c",
+      "registrationSha256": "121b00b33fb7161732341679431d49e7926d4d15bfbb68dfeb1ec876618824a2",
       "source": {
         "commit": "60d239cae850a5f0e8d374d0f1aeecb7a03c9c9e",
         "committedAt": "2026-12-18T19:18:34+08:00",
@@ -249,11 +275,15 @@
       "winc": ">=0.3.798"
     },
     {
+      "categories": [
+        "languages",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Coral language support: syntax highlighting, snippets and language server.",
         "zh-CN": "Coral 语言支持：语法高亮、代码片段和语言服务器。"
       },
-      "detailSha256": "78d7294e8c19db67a82f70eda08a2cc2c48b749119ecaf266e063dbbebfc2655",
+      "detailSha256": "f2ae15f142e36cda407b548bed8030f4e3c305fd0d54e10dfcdedc05cfbfef6b",
       "download": {
         "filesSha256": "6339e698dd2a96e8f5f30e6dab564b8854c3a6dec10973db9037e9dab2900a55",
         "type": "github-archive",
@@ -269,7 +299,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "9a2a943d25da20079011925342d69ae13097984e5c2d40f86a3c862b8e4e006d",
+      "registrationSha256": "7c6b67ec1e1b774e925895af2872fe80fb758aae01b6e38f80bfc1588b6db9e6",
       "source": {
         "commit": "bc5187a98a42f53e4f5eb210fb0854158317eafb",
         "committedAt": "2026-12-23T12:08:22+01:00",
@@ -284,10 +314,13 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "A dark blue-purple theme with vivid syntax colors, based on Dark Plus Moon Lite."
       },
-      "detailSha256": "b81e9d3f8cb9b2d0801ebd37fcefca76d0ce545da2d7ccae5308065243398497",
+      "detailSha256": "76106fbc3c1fc79db9429cb71e159ff3cf5b49e50832e2435efb8b3484fa2573",
       "download": {
         "filesSha256": "f470d24c2b623dc6dc7c13f5388fa7ea9582b540768c9948257a801e18b60c41",
         "type": "github-archive",
@@ -300,7 +333,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "4e0a8dca405e104e140f8fa520d7c2f097fa6f7358b05027422dec08d8f4955c",
+      "registrationSha256": "bccc2d9ffd1453f74b0dd9dfc711e2e9fe38463303680ce891c3217fa0f4d296",
       "source": {
         "commit": "c0a9a698fafed2ffccb1f89acf559157be9cf4fa",
         "committedAt": "2026-12-21T17:40:33+08:00",
@@ -315,11 +348,14 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "Shows the Catppuccin Latte file icons in the file tree, editor tabs, quick open and search results.",
         "zh-CN": "在文件树、编辑器标签页、快速打开与搜索结果中显示 Catppuccin Latte 文件图标。"
       },
-      "detailSha256": "4d19dfcbc8e535ee5faaed0469e9b6ec3b11874df8b4d4abf151ddbae7f9122f",
+      "detailSha256": "338158d735618f6f459718cd45114fad256054fbb0a453f1e4c60dc48cc30dd1",
       "download": {
         "filesSha256": "8b90ab78d46621523c0e486f4f86ab85885c69d44a595327d2b7f8268311747c",
         "type": "github-archive",
@@ -333,7 +369,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "4dc03cdf9e8b0f9bbc6ca8fc9f7c5464e243f95d4544dc157faa3feefcde072e",
+      "registrationSha256": "21ef50d85b8da7bb059905d70dea408ecca6c7fed1bfdecfc8a814f298831d60",
       "source": {
         "commit": "f4f2de4f5380567f40aa156938c14e736e1ce4ca",
         "committedAt": "2026-12-28T09:40:18+08:00",
@@ -348,11 +384,15 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "C and C++ language server, project index, lint and formatting with clice.",
         "zh-CN": "使用 clice 提供 C/C++ 语言服务器、项目索引、lint 与格式化。"
       },
-      "detailSha256": "5ff374acfa3f0216b14bfa5535ccb8923089d8bb41b3236ee005e32416bcf552",
+      "detailSha256": "414a134f56ce1e9b81952d1f1e97a428605ced689762b8084ce42f0fc10ffe16",
       "download": {
         "filesSha256": "59755bff37f070f71ccae4c9e700233f877de3c3c4f68d42ddbb3dc5082954f7",
         "type": "github-archive",
@@ -368,7 +408,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "b8e69cc51dee9d3c1511c9a59a0a674eaabc2022e3d7778d590bd2bfde22e67f",
+      "registrationSha256": "0606f153fc7f8b7883d2e2e3f09a1fc19baeb6fb02b9b12e4378718351a6307a",
       "source": {
         "commit": "3092d68cc759a839dcd52cf93a2e07ccadbb3a5e",
         "committedAt": "2026-12-24T10:05:40+08:00",
@@ -383,10 +423,13 @@
       "winc": ">=0.3.798"
     },
     {
+      "categories": [
+        "ai"
+      ],
       "descriptions": {
         "en-US": "一键启动 AI 编程 Agent：Claude Code、Codex、pi。"
       },
-      "detailSha256": "d82490a970dc1f740f0b88db8df0e9806e84be3596f4385fe0da54fcb0e42680",
+      "detailSha256": "01fd13923901f3a739039e7e84da9178b06608bcc9581956de8de91da263f0df",
       "download": {
         "filesSha256": "1ec5144bb288ef52917cbede888b0d8cef07244aa5a9013887189031d180e46e",
         "type": "github-archive",
@@ -401,7 +444,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "bf7f5702c3d65f196c25a6cd778ab0032fe9da15a398cc6eff7d3720e4b2d14b",
+      "registrationSha256": "488e0ee984785306bc004fe33c6d6f31a1850614bd6d562782483630d9dec9c2",
       "source": {
         "commit": "f1fdca08cfef3bc3c40cda1a9934ce3e7539a073",
         "committedAt": "2026-12-23T05:22:35+08:00",
@@ -416,10 +459,14 @@
       "winc": ">=0.3.0"
     },
     {
+      "categories": [
+        "languages",
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "Run, build, check and test Odin packages, with the ols language server and odinfmt."
       },
-      "detailSha256": "15d27088bebb777a3fd9068325533d2754ddfbcd21d98fd7921578e70a5de759",
+      "detailSha256": "d327a93c020ce0e3ee897463f3c00e5fd6df82f2efee071f96b80af91023f86f",
       "download": {
         "filesSha256": "b9ad679dc9c7b7cb1760c8857ec8780a697f45c22979418f1df566391be951e5",
         "type": "github-archive",
@@ -434,7 +481,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "8b0d770054c96e3a15c3fa522d909853357ce607e45da3e5d2117464ac7e22dc",
+      "registrationSha256": "332b734218184e6661ce15fb40cb1d05c4e52f2bfa5cc71ca67caa37979bf249",
       "source": {
         "commit": "42731b8e3628ddf3a96584b90f034b3215fbe506",
         "committedAt": "2026-12-24T15:21:57+07:00",
@@ -449,10 +496,14 @@
       "winc": ">=0.3.798"
     },
     {
+      "categories": [
+        "languages",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "Elvish language support: syntax highlighting, snippets, run and compile checks, and the built-in Elvish language server (elvish -lsp)."
       },
-      "detailSha256": "5a01d09962a7cc620842b5b239ef4908825ba00b8841747a42e6337cab271b02",
+      "detailSha256": "5e6a6535385d57fcb865b3b6ba9ffcd7cb3a500958bae54fbce4b5202ac5e220",
       "download": {
         "filesSha256": "74f019783a0726786bc9f404549cd8134ca00c1ef726650b21dba2e060ffdc72",
         "type": "github-archive",
@@ -467,7 +518,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "a809aae9478639e5594e508155ab68535bf1576b5ab7c498bd7155b36f9baf59",
+      "registrationSha256": "436c1f9012a2b780d51d7e0460f51dab03501aca157fd770066660cee54ad905",
       "source": {
         "commit": "3253cfb4a3353c58930d429a971f628f9c305899",
         "committedAt": "2026-12-25T08:00:17+08:00",
@@ -482,11 +533,14 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "formatters"
+      ],
       "descriptions": {
         "en-US": "Format 62 file types including web, Java, SQL and Python. Optional fixes. Requires Node.js 24.15+.",
         "zh-CN": "格式化前端、Java、SQL、Python 等 62 种文件，支持保存时格式化与可选修复。需要 Node.js 24.15+。"
       },
-      "detailSha256": "4886448b8e8808e0fd565c7418a9c3e9af021f80aa4302b3309a4a50e0488cc3",
+      "detailSha256": "7066ed647d426b712e3ec39a204d42f3a27dfca75a36425971f63bb4c7bdfdb4",
       "download": {
         "filesSha256": "71f81643bf138a2a7bc4ec8ec9b96611795fea21bc0c32d3373dfa0cd40d3786",
         "type": "github-archive",
@@ -505,7 +559,7 @@
         "linux",
         "windows"
       ],
-      "registrationSha256": "67e6ee39dec5312ddab6eca055025c517b86a4b33ba09eec9a26e2e605925cfe",
+      "registrationSha256": "b2e3ae24dababa901d7570b05c5f83c57173e85b81db2f82cb4e9fa1419a99bf",
       "source": {
         "commit": "22c056da6e2e12c4bdd39b09d3f1b2b388f117f6",
         "committedAt": "2026-12-28T09:51:05+08:00",
@@ -520,10 +574,13 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "Soothing pastel file icons for Winc (Catppuccin Macchiato palette, best for dark themes). A declarative port of catppuccin/vscode-icons."
       },
-      "detailSha256": "e23bc5cb7e08c95cce45223537fe6eb43e6fbee4b29bc878cc71cb726b050f35",
+      "detailSha256": "ea7b1ec19d9593a73a1699f0691bcee794c06976c6772cefc6d1a8fba2873646",
       "download": {
         "filesSha256": "c72f6539b561207f6ac6ebdae6915e3c19bdde9ecf97048cf8d3c0224cd04b95",
         "type": "github-archive",
@@ -536,7 +593,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "50ef5bee50dd1bae54973589f72658b75399a695314e09d5a6af061666185067",
+      "registrationSha256": "36d63a78181cff478c2dc2eaa33756ae0da4f642063a8ffa368d3d6c1fcea9eb",
       "source": {
         "commit": "931a09d078ddc2da469d4a4a76bbfd2c43e48635",
         "committedAt": "2026-12-28T10:51:13+08:00",
@@ -551,10 +608,13 @@
       "winc": ">=0.3.1031"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "Soothing pastel file icons for Winc (Catppuccin Mocha palette, best for dark themes). A declarative port of catppuccin/vscode-icons."
       },
-      "detailSha256": "580bdb8a0cc9c8404fac7837c7d98b677c159d84c6f744e46d934bf45f1b96cf",
+      "detailSha256": "163879eacb2d516a9c55e1d9f405286a5792604154cd30be39efd7a40b20b2ce",
       "download": {
         "filesSha256": "42e39c0319cb99911ebdac47dc35f683fb640a278b236db5e67c535c3cc76c40",
         "type": "github-archive",
@@ -567,7 +627,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "bc92cf9c0dcd664521c3553c5b5417c4867d2ae2604c3d420d6dcf9aa8a3d27b",
+      "registrationSha256": "37ada22fa43c8ed3c0f3ef6ca2538e93d21a6030f8cb3baa8b59fcc9d84709df",
       "source": {
         "commit": "931a09d078ddc2da469d4a4a76bbfd2c43e48635",
         "committedAt": "2026-12-28T10:51:13+08:00",
@@ -582,11 +642,14 @@
       "winc": ">=0.3.1031"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Completion, diagnostics, navigation, rename, hover, inlay hints and semantic highlighting for Zig with the zig-analyzer language server.",
         "zh-CN": "使用 zig-analyzer 语言服务器，为 Zig 提供补全、诊断、跳转、重命名、悬停提示、内联提示和语义高亮。"
       },
-      "detailSha256": "efe9b68800c4ea1ffc6917c31c58cd89a71d45f0e289be1a04b34b16de5d8d80",
+      "detailSha256": "a63a437276eb7ffcc2fd93e38593c8096b898d752737ef28f14fff67b080e1ca",
       "download": {
         "filesSha256": "ae9bb6ebbb8c96eccb5700ee2db2326d21e95bb1f09da15fb937005cec5adb0c",
         "type": "github-archive",
@@ -602,7 +665,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "88b58eaf82b2e9d82870cbb8cbdccd0f52617588d8b7d78bae1dcf281ad99000",
+      "registrationSha256": "44ccf1a9d8aee465dc7cd43155e11fd8713f0cbe2b756e773ba0f443707e9706",
       "source": {
         "commit": "a298ca722fca818b667cb9c2fdfb1301dd342e16",
         "committedAt": "2026-12-19T20:29:32+08:00",
@@ -617,11 +680,14 @@
       "winc": ">=0.3.798"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Adds limn syntax highlighting for AutoHotkey v2 scripts (.ahk/.ahk2) and connects thqby's ahk2 language server (using Node.js from PATH) for hover docs, go to definition, completion, signature help, diagnostics, document symbols, folding, semantic highlighting, rename, and formatting.",
         "zh-CN": "为 AutoHotkey v2 脚本（.ahk/.ahk2）提供 limn 语法高亮，并通过 thqby 的 ahk2 语言服务器（使用 PATH 中的 Node.js）提供悬浮文档、转到定义、补全、签名帮助、诊断、文档符号、折叠、语义高亮、重命名与格式化。"
       },
-      "detailSha256": "838ddc473e4117d382f2fb8cd21261966fcbdd4f7e2950a1a830af16d580c610",
+      "detailSha256": "1a7ffeaa10a875e224c47c2b18508459b77c73953b5ebb1b8752ab99d94f999d",
       "download": {
         "filesSha256": "65436895b81568d63ab40605be6bc1ff5996e3fbb8daa170bfe35833d5448f0e",
         "type": "github-archive",
@@ -641,7 +707,7 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "1b008e219bf3e2a69c03469232714762de4f07088360e2d9782f4a65af8a66e3",
+      "registrationSha256": "64237216071e6bf88bb3db695e2cbe83fb644040c115d5d8bf3d4a48112ba250",
       "source": {
         "commit": "39502571771375ed4a3e15200c37b37124e7b663",
         "committedAt": "2026-12-23T15:37:41+08:00",
@@ -656,10 +722,13 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "Colourful file-type icons for the file tree, Git views, editor tabs, quick open and search results. A declarative port of the Atom file-icons package."
       },
-      "detailSha256": "2630831bc1828ea587222f81a8a068633043e5293c1d32704097555d6a2273dc",
+      "detailSha256": "d5242bb0f7c4e24a5e82e79c048e304e8e9b4dd6dc7dd9be7d1242f5e88c2192",
       "download": {
         "filesSha256": "00f131262774b24a6f86a3ef0b3bdebd2571e7b20d0a809bf5a85605a570a67d",
         "type": "github-archive",
@@ -672,7 +741,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "6686bd83b32b84efe9ee8c9a2454f0c465175f1003f6d74b04f6339183ef6a34",
+      "registrationSha256": "9f661e9393d1f007709e95c7cea6db781535219625e1339623ceabfb7b7ecf08",
       "source": {
         "commit": "464d7f9f7d30ae72eb43a9df95e4581bcaf6e8ab",
         "committedAt": "2026-12-25T01:06:58+08:00",
@@ -687,10 +756,13 @@
       "winc": ">=0.3.1031"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "在 go.mod 中查看依赖更新。首次打开时可按提示安装语言服务器。"
       },
-      "detailSha256": "48acb1d2bf99a130c14a39f5d1aac3b5ef32ec2367b1cb6651720ffad9f98d83",
+      "detailSha256": "7f6bb1b766e3d81abba6766c28860fb46f42fa992a5332c6dc845fc3865c5774",
       "download": {
         "filesSha256": "7c5ea18facd64ae4213af083e54b06c47955912c32e52c0ffa26cd34b88dc70e",
         "type": "github-archive",
@@ -705,7 +777,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "e30dcf8190a413554a7f45df667e97d9cd069e97ced22e5372e5c98b1f4da92a",
+      "registrationSha256": "85d9717d2571ea56567dc5022a7b875be58a7c9fd0f0e509b1b85b08adc28bee",
       "source": {
         "commit": "0670b35d1cf55699209ef1bdadeb22fbda4e0171",
         "committedAt": "2026-12-23T15:15:39+08:00",
@@ -720,11 +792,14 @@
       "winc": ">=0.3.798"
     },
     {
+      "categories": [
+        "source-control"
+      ],
       "descriptions": {
         "en-US": "Review changes and history, stage files, resolve conflicts, update and commit Subversion working copies in Winc.",
         "zh-CN": "在 Winc 中查看改动和日志、暂存文件、解决冲突、更新和提交 Subversion 工作副本。"
       },
-      "detailSha256": "4cb509ca49a90944e5bbb65f765d69fad09e177cf11c69af0cf4838ad34e90ff",
+      "detailSha256": "1d0c0f9c68d6cd8140551b72b8fec15b3b1fdd2d3b177e9ee98f52a53d3e381c",
       "download": {
         "filesSha256": "f57a2671a0e448fc2a563627e4e2711a50757b91cd17a49f719d42b47b347c21",
         "type": "github-archive",
@@ -739,7 +814,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "9091bb629eead3cb94f0467743bf6586eaf068c0c4728f768965c2fc42f3be34",
+      "registrationSha256": "e36b16406ba7913244b387744853f30f996c350ce0745d72a852538a6bf42812",
       "source": {
         "commit": "4a18b216acdf8ac4e61020d46b17b3015ca545f9",
         "committedAt": "2026-12-21T09:28:50+08:00",
@@ -754,10 +829,14 @@
       "winc": ">=0.3.798"
     },
     {
+      "categories": [
+        "tools",
+        "snippets"
+      ],
       "descriptions": {
         "en-US": "复制代码引用和相对路径，跳到空括号，智能补符号，PHP 类与 Git 快捷操作。"
       },
-      "detailSha256": "d794fac18abc0802ab71a25d40c4bbd8dc1c0d47259c8615701f941fdae63b7b",
+      "detailSha256": "bf293c7d606c2e4da269a33510248bd7613e2429a4bc38f0797dc4bb48317b5b",
       "download": {
         "filesSha256": "1378de55eabb5a62d926389fec86b4a860a90574cbf5e610c84e58859be62d83",
         "type": "github-archive",
@@ -774,7 +853,7 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "48d08837f0bdf087ef2e8cf65fe7d0e5bfb0eaed44b2af57b2499918f7ab3e61",
+      "registrationSha256": "5b1648e8bd9e6b6f9272188987f5c228070f43fad87fe7ef7db0e17c9e0d48df",
       "source": {
         "commit": "99eca885e730636c33a1752fdef711f853bad22c",
         "committedAt": "2026-12-24T15:05:07+08:00",
@@ -789,10 +868,13 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "localizations"
+      ],
       "descriptions": {
         "en-US": "Russian (ru-RU) interface localization for Winc."
       },
-      "detailSha256": "0e93357b9ac909b31239f9e8134b5a9d5031715776350e5fc1b54b749c9485f4",
+      "detailSha256": "5901c050c75d958f04e70da1d5895c038a34b7d753c8a8b8601a5c27bc228b6b",
       "download": {
         "filesSha256": "11fad8fbfe6bfcd4fbda6f68439bdf16d5d44fb5fb02c84b4d2fe71a9348477e",
         "type": "github-archive",
@@ -805,7 +887,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "e76319161da63c45994f57fedee0c9447858a40a5c2ceca9b6fefa499c3aba3c",
+      "registrationSha256": "f5f75ef74437a31d730279a4f6c54169b823304e022dd8bff4d1efcca031a289",
       "source": {
         "commit": "8271ab5b15a99e28c16b3e8318e9b4a2d36712a2",
         "committedAt": "2026-12-28T11:59:44+06:00",
@@ -820,11 +902,14 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Create Foam daily notes (one Markdown file per day) from the command palette.",
         "zh-CN": "在命令面板里新建 Foam 日记，一天一篇 Markdown。"
       },
-      "detailSha256": "d7d66c3a47835a957bc69ec74e163dc5ff57b97e65f20d942423f86d40f4a373",
+      "detailSha256": "e764a66109f166123ea3a3c5b70fc7c148acc4fd0147c18492f059d871225037",
       "download": {
         "filesSha256": "c85b2fe44dd630a82693457c84d28048c3fcb500c4b0b9b902a86a73a2acb102",
         "type": "github-archive",
@@ -840,7 +925,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "5d9ab875b5c152a790e13642bcf671d6cd883ecfed539c5e1760a15f4accf0ae",
+      "registrationSha256": "67ef0f45df24542f17c4ffb95aa3becbb2cd7d5c48172da5104a65b0436cb580",
       "source": {
         "commit": "6c56ffca087368eea22c3c1a16030f67cf0798ca",
         "committedAt": "2026-12-19T11:35:49+08:00",
@@ -855,10 +940,13 @@
       "winc": ">=0.3.601"
     },
     {
+      "categories": [
+        "localizations"
+      ],
       "descriptions": {
         "en-US": "為 Winc 添加繁體中文 (zh-TW) 介面支援。"
       },
-      "detailSha256": "1e0a39c21cc5018256cd043d3e92f527fc6d70223685d8ca60aec12628d28a74",
+      "detailSha256": "42b15253cc345c494b6afd51ceb19d8ffdba415443d7e4209ace241588e15019",
       "download": {
         "filesSha256": "b22912dfc5a50fa51e5d42214fb1d5b5514a849a48ce5582d6b37a58aaeba494",
         "type": "github-archive",
@@ -871,7 +959,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "f93dcd5d749b3e51f6bac17169bd9e7a2b4bc1dfd4ee696e61a947c297f44637",
+      "registrationSha256": "ca4d598f12294377760d11d6360d7154883038f59d5e3e2a83e8cac83b694e51",
       "source": {
         "commit": "da7b22e3348f7f97b207a6b379a678194a05801c",
         "committedAt": "2026-12-27T17:43:25+08:00",
@@ -886,11 +974,14 @@
       "winc": ">=0.3.978"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
         "tr-TR": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır."
       },
-      "detailSha256": "327ce179d1eaa97d59b5f04667fbb1592d4c770ec706bc6ae05b1be15b04c143",
+      "detailSha256": "d83ec7dc90b78f3ba45e473315cc6b623d22f1855609090e846307ec3d49ce58",
       "download": {
         "filesSha256": "ec2ad48084e8a9e781942369132fe2a12a6e2d5d1292ea08c2b74f4ed2877d5f",
         "type": "github-archive",
@@ -906,7 +997,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "aca8b91199cd236b13265f69e6c9729af027be78ad79328729cfbaf7971e4016",
+      "registrationSha256": "d28fa23d2f14ded73879e1d620d4ed009a940d42cde37b3884ad532786134268",
       "source": {
         "commit": "75d169a3b4628d883b8664515feeb9a738c38553",
         "committedAt": "2026-12-25T15:47:56+03:00",
@@ -921,11 +1012,14 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "localizations"
+      ],
       "descriptions": {
         "en-US": "Turkish language support for Winc Editor.",
         "tr-TR": "Winc Editör için Türkçe dil desteği."
       },
-      "detailSha256": "597b9ff576ca7947deca2b122105edb7a54d570068c6890e95736bd4dabf083c",
+      "detailSha256": "e184837b6192fb7c5cef47fd52b81ff2bb0c361ab7f677c3a6c3802849326340",
       "download": {
         "filesSha256": "c69d113465a89de3ad42f83fd540b70f03a08cbf5259defcf02ccb646b917c76",
         "type": "github-archive",
@@ -939,7 +1033,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "ffbdac422ad0760faf6c5809be0a8e883e740871095485020322de2e9dbfee53",
+      "registrationSha256": "a1dd1692c19358ce6443126b41a50ef0b0a6d8beb4262d9b12b0badf6b4100a4",
       "source": {
         "commit": "8dba611fa292f1c92b8441b619a55c375c38fc48",
         "committedAt": "2026-12-21T23:04:31+03:00",
@@ -954,10 +1048,13 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "themes"
+      ],
       "descriptions": {
         "en-US": "Shades of Purple and Super Dark themes converted from the VS Code theme by Ahmad Awais."
       },
-      "detailSha256": "225e861b1eb90b1a2fac2a23e60f8952c6b3c557259e382fb7be9fe4a8b245bb",
+      "detailSha256": "3ce3faa9ca99bd605d95a84efb60e102517b3d0829f552363ecc6cad96299713",
       "download": {
         "filesSha256": "4c16a8e186b941f0307df50d7403da5e30a46c0d9241df27fc77c160457a1fea",
         "type": "github-archive",
@@ -970,7 +1067,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "66979d421dc884e1fd6c3e60c7f764721c9b043fd1f0f632ca3720c33822a0cc",
+      "registrationSha256": "d02621798bc07da8a4626c1b10102bcc91b74fcc35fef0d583bbaed1ed91e63f",
       "source": {
         "commit": "4f13154784d50793127771abdb459a4428d97990",
         "committedAt": "2026-12-24T17:08:12+08:00",
@@ -985,10 +1082,13 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "localizations"
+      ],
       "descriptions": {
         "en-US": "French interface language pack for Winc."
       },
-      "detailSha256": "bf96267ed8c1707c8fac734958ed04c41498ef218da971d9960e045f71c3c5ca",
+      "detailSha256": "e6967c5455cbe6d902471e4e53b4cb6bef5ddfed3c99177a76afdf1260af9830",
       "download": {
         "filesSha256": "2762b3ed992a49bd84ec166cadc16ab9cfb082f1abbdac12e2e965a97b0f7807",
         "type": "github-archive",
@@ -1001,7 +1101,7 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "0f8bc9227752b87c23374ca624b250ca2633c42079f103f99b15b17864ec23ba",
+      "registrationSha256": "7870fb10c633c0c98839c43617be8618a213261a3fbfbeaaec2a3538847262cc",
       "source": {
         "commit": "c1d4179f466d23434801238c8c9fd5c9da986e45",
         "committedAt": "2026-12-20T22:51:32+01:00",
@@ -2844,11 +2944,14 @@
       "winc": ">=0.2.713"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Choose an environment, send the request at the caret in a .http file and inspect the formatted response in Winc.",
         "zh-CN": "在 .http 文件中选择环境，发送光标所在的请求，在 Winc 内查看格式化响应。"
       },
-      "detailSha256": "d60a5b4a16894acd9c576ebb1c4ee7447ff0c127ced150bea833e32b90dc13dd",
+      "detailSha256": "25538a88042f8c8c2c684af9ac663f20fdc2172c61637d569c6186d476c97c48",
       "download": {
         "filesSha256": "e5555a4657fadcbaaaaa7c36f7620cfcad4372b844142a92adeb2de03e02c392",
         "type": "github-archive",
@@ -2866,7 +2969,7 @@
       "platforms": [
         "macos"
       ],
-      "registrationSha256": "a06b4c2f307fb4a5cd0e67477aee62c1dc823272b9138ac597f836be17b77ba1",
+      "registrationSha256": "13eb71564a06bbfa1e9256bda6e8df111367a2e78f210ecfe16526768f7529e9",
       "source": {
         "commit": "93271d550e1edf5df5b17e7575b9faa1e4131f38",
         "committedAt": "2026-12-27T16:57:01+08:00",
@@ -2881,11 +2984,14 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Search a Makefile by target name or comment, then run the selected target in the Winc terminal.",
         "zh-CN": "按名称或注释搜索 Make 目标，在 Winc 终端中运行选中的目标。"
       },
-      "detailSha256": "3a84375e57279ee7363fea7f7944e200d04d94f07a92a49dbbc862ba3dca335c",
+      "detailSha256": "d336be94fa1f496dc085a7a7245858530675874f36f9458951a131fbc216abf6",
       "download": {
         "filesSha256": "b6d901744baf08bd800c12406e7f33c763695d0815ef24aaa3ec66be3748f258",
         "type": "github-archive",
@@ -2904,7 +3010,7 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "a58713c4cbfaa7317de154ec329dd010bbfd6c3ac9024f0e664d29e714b7bef8",
+      "registrationSha256": "425d730f583a051105ddd33107c92a90028d06aa8cd8300f32ee2b2a224d04d9",
       "source": {
         "commit": "93271d550e1edf5df5b17e7575b9faa1e4131f38",
         "committedAt": "2026-12-27T16:57:01+08:00",
@@ -2919,11 +3025,14 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "viewers"
+      ],
       "descriptions": {
         "en-US": "Preview a saved Markdown file in the Winc terminal. Switch between Glow and mdcat and see edits on save.",
         "zh-CN": "在 Winc 终端预览已保存的 Markdown 文件，随时切换 Glow 与 mdcat，保存后自动刷新。"
       },
-      "detailSha256": "86b0a0f0fece4efd328a32576c2be5a949e17d9a6c891780a8cf01ce560db1a0",
+      "detailSha256": "6dee61e1736a684434167baff008a4c0b9c12c93634d190bf4bc70fca1807d01",
       "download": {
         "filesSha256": "bdf1c329df30138978d946771c141743dfaef8cc63493e615754e26ffc1c103b",
         "type": "github-archive",
@@ -2941,7 +3050,7 @@
       "platforms": [
         "macos"
       ],
-      "registrationSha256": "157c7582a96cde1b956b14b21804849f7d174a008dd2ffb4ac8f7d9abf39f91d",
+      "registrationSha256": "c0f0ef186147f12c4d4079deca91ca8ea2ef6738fadadcb552cbf075e69e0f86",
       "source": {
         "commit": "93271d550e1edf5df5b17e7575b9faa1e4131f38",
         "committedAt": "2026-12-27T16:57:01+08:00",
@@ -2956,11 +3065,14 @@
       "winc": ">=0.3.1030"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Start a local static HTTP server with live reload for HTML files and folders.",
         "zh-CN": "一键启动本地静态 HTTP 服务器并支持文件保存自动刷新（Live Reload）。"
       },
-      "detailSha256": "85befcb3577998c38179c76d7ff52c8ede18b73b7a690aa78180a3a88a1998fb",
+      "detailSha256": "8058ec4dd47cdbfcbde0c67e4fa97fc41fae9f4e4ff20d6a1e5e9f1ed08bbb69",
       "download": {
         "filesSha256": "123c564bd1fff3878fde473d79b4e9e3c31531aa18c462eb6dc9fce12752a35c",
         "type": "github-archive",
@@ -2975,7 +3087,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "501a88346f3fed8aecf31b00493e01a51237bc4f2639f5521696d036dface434",
+      "registrationSha256": "df420c8754ffeb3e26dd4adae00b5303386a3beb3c7e7413e998e076bf819fdf",
       "source": {
         "commit": "c386c4c1be5476ae8d0b8e6f2e3bfc2359006dbb",
         "committedAt": "2026-12-23T19:28:30+08:00",
@@ -2990,10 +3102,13 @@
       "winc": ">=0.3.601"
     },
     {
+      "categories": [
+        "languages"
+      ],
       "descriptions": {
         "en-US": "Protocol Buffers navigation through a pinned Buf language server."
       },
-      "detailSha256": "e64706559bcbfedcff9d12016f9635a3ed06264721f2e39e9080ffe16e08c297",
+      "detailSha256": "d661b477c374a2fe7580ad0b47cccb988468a1a829f02b13882ac29b5faa552b",
       "download": {
         "filesSha256": "62cd82182403bd466885cff37b5f2ee6eaa2a0b39703d914486cde4b57f1a71e",
         "type": "github-archive",
@@ -3008,7 +3123,7 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "997083fe3f3bcc1b94c07dc95ae5168bf8b9393fefbb3d926427bc564777c544",
+      "registrationSha256": "d15c23f011198e015776b2b38dbfaaaaa51291800685447f3f631f10abd211a5",
       "source": {
         "commit": "e90cd0d0cdeebb7473e69da6b4f095fd8d52533b",
         "committedAt": "2026-12-27T20:49:33+08:00",
@@ -3023,11 +3138,14 @@
       "winc": ">=0.3.1031-nightly.6"
     },
     {
+      "categories": [
+        "tools"
+      ],
       "descriptions": {
         "en-US": "Back up Winc settings and installed plugins to WebDAV, and restore trusted snapshots.",
         "zh-CN": "将 Winc 设置和已安装插件备份到 WebDAV，并从可信快照恢复。"
       },
-      "detailSha256": "363619a8c0401c27a44c04a7a47ad57dbe4075841b78bbeecee445db642b5cba",
+      "detailSha256": "b4d35deb44754db17ef864b74c34bbcee99216717f953c7d9fc93c787d81799f",
       "download": {
         "filesSha256": "bda7a0a29582dd7d248633e06377fa4053e9cdb4b7ec14fbf2339ca3c6c60c6a",
         "type": "github-archive",
@@ -3047,7 +3165,7 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "1ac347ce6584f9bcf5243eeacda791cb7f2945f79cbe90760a2d90ad0bbd558f",
+      "registrationSha256": "41072c739017501c405c89ad6e36e829b046b68d3009d202ace3dc59698123c7",
       "source": {
         "commit": "278fe7743ca4b76220613cb8558d9107f0f85559",
         "committedAt": "2026-12-21T11:36:54+08:00",
@@ -3062,8 +3180,8 @@
       "winc": ">=0.3.978"
     }
   ],
-  "publishedAt": "2026-12-28T10:12:33+00:00",
-  "registryCommit": "0e48b789d72e1d16812b239aafc29046726b52b5",
+  "publishedAt": "2026-12-28T10:32:14+00:00",
+  "registryCommit": "249be5f89447b4c1a1394620e6caeaff1158ed93",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": []
